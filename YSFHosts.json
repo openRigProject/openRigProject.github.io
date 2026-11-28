@@ -2082,7 +2082,7 @@
       "description": "KB0WMA_YSF_REF",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "75.161.54.1",
+      "ipv4": "75.161.67.224",
       "ipv6": "2605:59c8:f00:ed9a:d59c:294c:e1c3:8472"
     },
     {
@@ -6185,7 +6185,7 @@
       "description": "HELLAS-ADNDMR",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "77.181.3.178",
+      "ipv4": "93.130.136.227",
       "ipv6": null
     },
     {
@@ -7274,7 +7274,7 @@
       "description": "URF288",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "79.36.144.172",
+      "ipv4": "87.7.111.237",
       "ipv6": null
     },
     {
@@ -7560,7 +7560,7 @@
       "description": "Scanner gruppo",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "87.12.254.60",
+      "ipv4": "87.17.76.145",
       "ipv6": null
     },
     {
@@ -7945,8 +7945,8 @@
       "description": "LEFARS-MULTI",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "77.68.25.66",
-      "ipv6": "2a00:da00:f22a:4f00::1"
+      "ipv4": "45.76.130.186",
+      "ipv6": "2001:19f0:7400:2d21:5400:7ff:fe1a:58e2"
     },
     {
       "designator": "23522",
@@ -8802,7 +8802,7 @@
       "use_xx_prefix": false,
       "description": "Koeln-Aachen",
       "user_count": "000",
-      "port": 42441,
+      "port": 42341,
       "ipv4": "85.215.138.68",
       "ipv6": null
     },
@@ -12268,7 +12268,7 @@
       "description": "Tri State Area",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "75.229.58.88",
+      "ipv4": "75.229.162.4",
       "ipv6": null
     },
     {
@@ -12599,6 +12599,17 @@
       "user_count": "000",
       "port": 42000,
       "ipv4": "64.177.51.75",
+      "ipv6": null
+    },
+    {
+      "designator": "43422",
+      "country": "US",
+      "name": "Fwy-Circle",
+      "use_xx_prefix": false,
+      "description": "FCS003-56",
+      "user_count": "000",
+      "port": 42000,
+      "ipv4": "51.222.200.186",
       "ipv6": null
     },
     {
