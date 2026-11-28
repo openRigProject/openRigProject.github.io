@@ -832,6 +832,17 @@
       "ipv6": null
     },
     {
+      "designator": "00104",
+      "country": "US",
+      "name": "URF104",
+      "use_xx_prefix": false,
+      "description": "URF104",
+      "user_count": "000",
+      "port": 42000,
+      "ipv4": "209.225.101.170",
+      "ipv6": null
+    },
+    {
       "designator": "00105",
       "country": "BR",
       "name": "REF105",
@@ -1290,7 +1301,7 @@
       "description": "HItach",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "153.162.122.182",
+      "ipv4": "180.14.86.48",
       "ipv6": null
     },
     {
@@ -1488,7 +1499,7 @@
       "description": "Hitachi245",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "153.162.122.182",
+      "ipv4": "180.14.86.48",
       "ipv6": null
     },
     {
@@ -4803,17 +4814,6 @@
       "ipv6": "2604:2dc0:101:200::425c"
     },
     {
-      "designator": "10104",
-      "country": "US",
-      "name": "URF104",
-      "use_xx_prefix": false,
-      "description": "URF104",
-      "user_count": "000",
-      "port": 42000,
-      "ipv4": "209.225.101.170",
-      "ipv6": null
-    },
-    {
       "designator": "10169",
       "country": "US",
       "name": "AD8G MultiMod",
@@ -7274,7 +7274,7 @@
       "description": "URF288",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "79.46.188.210",
+      "ipv4": "79.36.144.172",
       "ipv6": null
     },
     {
@@ -8793,6 +8793,17 @@
       "user_count": "000",
       "port": 42002,
       "ipv4": "212.159.79.56",
+      "ipv6": null
+    },
+    {
+      "designator": "26441",
+      "country": "DE",
+      "name": "Koeln-Aachen",
+      "use_xx_prefix": false,
+      "description": "Koeln-Aachen",
+      "user_count": "000",
+      "port": 42441,
+      "ipv4": "85.215.138.68",
       "ipv6": null
     },
     {
@@ -11706,7 +11717,7 @@
       "use_xx_prefix": false,
       "description": "YSF841",
       "user_count": "000",
-      "port": 42001,
+      "port": 42000,
       "ipv4": "158.180.80.27",
       "ipv6": null
     },
@@ -11717,7 +11728,7 @@
       "use_xx_prefix": false,
       "description": "YSF182",
       "user_count": "000",
-      "port": 42001,
+      "port": 42000,
       "ipv4": "168.107.6.135",
       "ipv6": null
     },
@@ -11883,7 +11894,7 @@
       "description": "CDP DX Team",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "95.248.74.15",
+      "ipv4": "79.14.147.158",
       "ipv6": null
     },
     {
@@ -14138,7 +14149,7 @@
       "description": "GB-H1L8RE",
       "user_count": "000",
       "port": 42002,
-      "ipv4": "5.81.115.61",
+      "ipv4": "95.147.125.174",
       "ipv6": null
     },
     {
@@ -14809,7 +14820,7 @@
       "description": "JJ2ZAS YSF REF",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "133.218.149.239",
+      "ipv4": "133.218.46.229",
       "ipv6": null
     },
     {
@@ -15854,7 +15865,7 @@
       "description": "Gateway-Lesta",
       "user_count": "000",
       "port": 42002,
-      "ipv4": "81.131.134.174",
+      "ipv4": "86.148.42.165",
       "ipv6": null
     },
     {
