@@ -2306,6 +2306,17 @@
       "ipv6": "2a02:4780:14:23a7::1"
     },
     {
+      "designator": "00600",
+      "country": "AQ",
+      "name": "ColdXLX",
+      "use_xx_prefix": true,
+      "description": "Small and cozy",
+      "user_count": "000",
+      "port": 42600,
+      "ipv4": "45.138.25.115",
+      "ipv6": null
+    },
+    {
       "designator": "00607",
       "country": "US",
       "name": "URF607",
@@ -2984,7 +2995,7 @@
       "description": "URF938",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "86.162.125.18",
+      "ipv4": "86.142.190.193",
       "ipv6": "2a00:23c8:fa75:c501:e65f:1ff:fed1:b7ba"
     },
     {
@@ -4909,7 +4920,7 @@
       "description": "pYSF3 DV-GR3",
       "user_count": "000",
       "port": 42005,
-      "ipv4": "46.12.186.183",
+      "ipv4": "46.12.230.142",
       "ipv6": null
     },
     {
@@ -6163,7 +6174,7 @@
       "description": "GR-C4FM-REFL",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "46.177.243.230",
+      "ipv4": "178.59.75.27",
       "ipv6": null
     },
     {
@@ -12169,7 +12180,7 @@
       "description": "ONDATELEMATICA",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "80.180.127.5",
+      "ipv4": "79.49.179.173",
       "ipv6": null
     },
     {
@@ -15216,8 +15227,8 @@
       "description": "Brundall RG",
       "user_count": "000",
       "port": 42001,
-      "ipv4": "86.162.125.18",
-      "ipv6": "2a00:23c8:fa75:c501:e65f:1ff:fed1:b7ba"
+      "ipv4": "86.142.190.193",
+      "ipv6": null
     },
     {
       "designator": "61685",
