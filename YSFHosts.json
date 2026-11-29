@@ -245,7 +245,7 @@
       "description": "Puerto Rico",
       "user_count": "000",
       "port": 43000,
-      "ipv4": "24.55.110.201",
+      "ipv4": "70.45.228.29",
       "ipv6": null
     },
     {
@@ -1301,7 +1301,7 @@
       "description": "HItach",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "180.14.86.48",
+      "ipv4": "153.175.206.251",
       "ipv6": null
     },
     {
@@ -1499,7 +1499,7 @@
       "description": "Hitachi245",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "180.14.86.48",
+      "ipv4": "153.175.206.251",
       "ipv6": null
     },
     {
@@ -2082,7 +2082,7 @@
       "description": "KB0WMA_YSF_REF",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "75.161.67.224",
+      "ipv4": "75.161.35.239",
       "ipv6": "2605:59c8:f00:ed9a:d59c:294c:e1c3:8472"
     },
     {
@@ -2886,6 +2886,17 @@
       "user_count": "000",
       "port": 42000,
       "ipv4": "85.215.56.38",
+      "ipv6": null
+    },
+    {
+      "designator": "00891",
+      "country": "US",
+      "name": "XLX891",
+      "use_xx_prefix": false,
+      "description": "DVARG XLX891",
+      "user_count": "000",
+      "port": 42001,
+      "ipv4": "47.156.55.213",
       "ipv6": null
     },
     {
@@ -5316,7 +5327,7 @@
       "description": "Puerto Rico",
       "user_count": "000",
       "port": 43000,
-      "ipv4": "24.41.236.219",
+      "ipv4": "70.45.228.29",
       "ipv6": null
     },
     {
@@ -5514,7 +5525,7 @@
       "description": "CHAT",
       "user_count": "000",
       "port": 42009,
-      "ipv4": "88.207.74.154",
+      "ipv4": "109.60.12.64",
       "ipv6": null
     },
     {
@@ -6207,7 +6218,7 @@
       "description": "HELLAS-ADNDMR",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "93.130.136.227",
+      "ipv4": "78.51.250.216",
       "ipv6": null
     },
     {
@@ -7098,7 +7109,7 @@
       "description": "MP Matrix",
       "user_count": "000",
       "port": 42022,
-      "ipv4": "95.247.196.92",
+      "ipv4": "79.42.153.238",
       "ipv6": null
     },
     {
@@ -7605,17 +7616,6 @@
       "user_count": "000",
       "port": 42000,
       "ipv4": "82.79.68.4",
-      "ipv6": null
-    },
-    {
-      "designator": "22606",
-      "country": "IT",
-      "name": "URF606",
-      "use_xx_prefix": false,
-      "description": "URF606",
-      "user_count": "000",
-      "port": 42000,
-      "ipv4": "87.106.55.42",
       "ipv6": null
     },
     {
@@ -10354,7 +10354,7 @@
       "description": "Experimental",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "86.61.13.193",
+      "ipv4": "89.143.175.119",
       "ipv6": null
     },
     {
