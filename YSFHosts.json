@@ -7307,7 +7307,7 @@
       "description": "URF288",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "87.7.111.237",
+      "ipv4": "79.19.174.147",
       "ipv6": null
     },
     {
@@ -8268,6 +8268,17 @@
       "ipv6": null
     },
     {
+      "designator": "24862",
+      "country": "UA",
+      "name": "XLX257",
+      "use_xx_prefix": false,
+      "description": "Multimode XLX",
+      "user_count": "000",
+      "port": 42000,
+      "ipv4": "45.89.91.89",
+      "ipv6": null
+    },
+    {
       "designator": "24943",
       "country": "IT",
       "name": "MULTIPROTNET",
@@ -8727,7 +8738,7 @@
       "user_count": "000",
       "port": 42000,
       "ipv4": null,
-      "ipv6": "2001:9e8:3430:4700:8aa2:9eff:fe8b:e708"
+      "ipv6": "2001:9e8:343a:3c00:8aa2:9eff:fe8b:e708"
     },
     {
       "designator": "26299",
@@ -8968,7 +8979,7 @@
       "description": "",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "79.184.106.216",
+      "ipv4": "79.184.78.218",
       "ipv6": null
     },
     {
@@ -12873,7 +12884,7 @@
       "description": "Lokale Gruppe",
       "user_count": "000",
       "port": 42003,
-      "ipv4": "77.12.110.64",
+      "ipv4": "77.12.209.166",
       "ipv6": null
     },
     {
@@ -14743,7 +14754,7 @@
       "description": "YSF-Reflektor",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "79.247.181.102",
+      "ipv4": "79.247.190.62",
       "ipv6": "2003:e9:f7ff:332c:3681:c4ff:fe19:a0b2"
     },
     {
@@ -14754,7 +14765,7 @@
       "description": "YSF-Reflektor",
       "user_count": "000",
       "port": 42032,
-      "ipv4": "79.247.181.102",
+      "ipv4": "79.247.190.62",
       "ipv6": "2003:e9:f7ff:332c:3681:c4ff:fe19:a0b2"
     },
     {
@@ -14765,7 +14776,7 @@
       "description": "YSF-Reflektor",
       "user_count": "000",
       "port": 42033,
-      "ipv4": "79.247.181.102",
+      "ipv4": "79.247.190.62",
       "ipv6": "2003:e9:f7ff:332c:3681:c4ff:fe19:a0b2"
     },
     {
@@ -15623,8 +15634,8 @@
       "description": "Only VW-mode",
       "user_count": "000",
       "port": 42002,
-      "ipv4": "91.16.237.253",
-      "ipv6": "2003:c9:8fff:3332:e228:6dff:fe74:b559"
+      "ipv4": "87.178.168.234",
+      "ipv6": "2003:c9:8fff:405d:e228:6dff:fe74:b559"
     },
     {
       "designator": "65083",
@@ -15634,8 +15645,8 @@
       "description": "Test",
       "user_count": "000",
       "port": 42003,
-      "ipv4": "91.16.237.253",
-      "ipv6": "2003:c9:8fff:3332:e228:6dff:fe74:b559"
+      "ipv4": "87.178.168.234",
+      "ipv6": "2003:c9:8fff:405d:e228:6dff:fe74:b559"
     },
     {
       "designator": "65084",
@@ -15645,8 +15656,8 @@
       "description": "Bayern",
       "user_count": "000",
       "port": 42004,
-      "ipv4": "91.16.237.253",
-      "ipv6": "2003:c9:8fff:3332:e228:6dff:fe74:b559"
+      "ipv4": "87.178.168.234",
+      "ipv6": "2003:c9:8fff:405d:e228:6dff:fe74:b559"
     },
     {
       "designator": "65085",
@@ -15656,8 +15667,8 @@
       "description": "Munich",
       "user_count": "000",
       "port": 42005,
-      "ipv4": "91.16.237.253",
-      "ipv6": "2003:c9:8fff:3332:e228:6dff:fe74:b559"
+      "ipv4": "87.178.168.234",
+      "ipv6": "2003:c9:8fff:405d:e228:6dff:fe74:b559"
     },
     {
       "designator": "65102",
@@ -16327,8 +16338,8 @@
       "description": "Sao Paulo",
       "user_count": "000",
       "port": 42001,
-      "ipv4": "177.172.216.214",
-      "ipv6": "2804:7f0:b771:904:d3e5:7c10:6045:32d4"
+      "ipv4": "179.225.179.205",
+      "ipv6": "2804:7f0:b771:1f15:6f73:128f:5abc:b5c7"
     },
     {
       "designator": "72407",
@@ -16338,8 +16349,8 @@
       "description": "SP link",
       "user_count": "000",
       "port": 42100,
-      "ipv4": "177.172.216.214",
-      "ipv6": "2804:7f0:b771:904:d3e5:7c10:6045:32d4"
+      "ipv4": "179.225.179.205",
+      "ipv6": "2804:7f0:b771:1f15:6f73:128f:5abc:b5c7"
     },
     {
       "designator": "72420",
