@@ -1503,6 +1503,17 @@
       "ipv6": null
     },
     {
+      "designator": "00247",
+      "country": "GB",
+      "name": "URF247",
+      "use_xx_prefix": false,
+      "description": "URF247",
+      "user_count": "000",
+      "port": 42000,
+      "ipv4": "172.236.8.198",
+      "ipv6": null
+    },
+    {
       "designator": "00252",
       "country": "GB",
       "name": "XLX042 - WDRG",
@@ -3006,7 +3017,7 @@
       "description": "URF938",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "86.142.190.193",
+      "ipv4": "86.186.109.228",
       "ipv6": "2a00:23c8:fa75:c501:e65f:1ff:fed1:b7ba"
     },
     {
@@ -4558,6 +4569,17 @@
       "user_count": "000",
       "port": 42001,
       "ipv4": "67.205.135.215",
+      "ipv6": null
+    },
+    {
+      "designator": "08035",
+      "country": "US",
+      "name": "N4KWT-BRAVO",
+      "use_xx_prefix": false,
+      "description": "BRAVO",
+      "user_count": "000",
+      "port": 42000,
+      "ipv4": "45.16.90.219",
       "ipv6": null
     },
     {
@@ -6409,6 +6431,17 @@
       "ipv6": "2405:6584:5700:400:2448:a863:26d4:515d"
     },
     {
+      "designator": "20570",
+      "country": "TH",
+      "name": "HS8AC",
+      "use_xx_prefix": false,
+      "description": "HS8AC Chumphon",
+      "user_count": "000",
+      "port": 42001,
+      "ipv4": "159.223.71.113",
+      "ipv6": null
+    },
+    {
       "designator": "20600",
       "country": "GR",
       "name": "GREECE C4FM",
@@ -7307,7 +7340,7 @@
       "description": "URF288",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "79.19.174.147",
+      "ipv4": "87.2.195.8",
       "ipv6": null
     },
     {
@@ -11322,7 +11355,7 @@
       "description": "FOX HOUSE",
       "user_count": "000",
       "port": 42001,
-      "ipv4": "151.26.148.8",
+      "ipv4": "151.26.154.249",
       "ipv6": null
     },
     {
@@ -12448,6 +12481,17 @@
       "ipv6": null
     },
     {
+      "designator": "42310",
+      "country": "FR",
+      "name": "YSF-XLX310",
+      "use_xx_prefix": false,
+      "description": "Serveur XLX310",
+      "user_count": "000",
+      "port": 42310,
+      "ipv4": "176.134.151.34",
+      "ipv6": null
+    },
+    {
       "designator": "42400",
       "country": "FR",
       "name": "XLX 424 ysf",
@@ -12500,17 +12544,6 @@
       "user_count": "000",
       "port": 42000,
       "ipv4": "162.213.130.92",
-      "ipv6": null
-    },
-    {
-      "designator": "42456",
-      "country": "FR",
-      "name": "YSF-XLX310",
-      "use_xx_prefix": false,
-      "description": "Serveur XLX310",
-      "user_count": "000",
-      "port": 42087,
-      "ipv4": "176.134.151.34",
       "ipv6": null
     },
     {
@@ -15238,7 +15271,7 @@
       "description": "Brundall RG",
       "user_count": "000",
       "port": 42001,
-      "ipv4": "86.142.190.193",
+      "ipv4": "86.186.109.228",
       "ipv6": null
     },
     {
