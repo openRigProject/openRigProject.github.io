@@ -2116,7 +2116,7 @@
       "user_count": "000",
       "port": 42000,
       "ipv4": "73.127.218.140",
-      "ipv6": "2601:8c0:100:ac0::83b9"
+      "ipv6": "2601:8c0:100:ac0::7b29"
     },
     {
       "designator": "00506",
@@ -6119,7 +6119,7 @@
       "description": "XLX Reflector",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "88.5.104.105",
+      "ipv4": "88.5.186.85",
       "ipv6": null
     },
     {
@@ -14186,17 +14186,6 @@
       "ipv6": null
     },
     {
-      "designator": "51149",
-      "country": "US",
-      "name": "XLX721",
-      "use_xx_prefix": false,
-      "description": "XLX721",
-      "user_count": "000",
-      "port": 42000,
-      "ipv4": "184.56.185.241",
-      "ipv6": null
-    },
-    {
       "designator": "51233",
       "country": "CA",
       "name": "XLX304",
@@ -15825,6 +15814,17 @@
       "ipv6": null
     },
     {
+      "designator": "63100",
+      "country": "US",
+      "name": "XLX631A",
+      "use_xx_prefix": false,
+      "description": "",
+      "user_count": "000",
+      "port": 42000,
+      "ipv4": "137.220.62.118",
+      "ipv6": null
+    },
+    {
       "designator": "63150",
       "country": "BE",
       "name": "YSF-DD",
@@ -15997,8 +15997,8 @@
       "description": "Only VW-mode",
       "user_count": "000",
       "port": 42002,
-      "ipv4": "193.159.38.253",
-      "ipv6": "2003:c9:8fff:2c2c:e228:6dff:fe74:b559"
+      "ipv4": "193.159.40.85",
+      "ipv6": "2003:c9:8fff:44da:e228:6dff:fe74:b559"
     },
     {
       "designator": "65083",
@@ -16009,7 +16009,7 @@
       "user_count": "000",
       "port": 42003,
       "ipv4": "193.159.38.253",
-      "ipv6": "2003:c9:8fff:2c2c:e228:6dff:fe74:b559"
+      "ipv6": "2003:c9:8fff:44da:e228:6dff:fe74:b559"
     },
     {
       "designator": "65084",
@@ -16031,7 +16031,7 @@
       "user_count": "000",
       "port": 42005,
       "ipv4": "193.159.38.253",
-      "ipv6": "2003:c9:8fff:2c2c:e228:6dff:fe74:b559"
+      "ipv6": "2003:c9:8fff:44da:e228:6dff:fe74:b559"
     },
     {
       "designator": "65102",
