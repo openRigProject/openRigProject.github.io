@@ -938,7 +938,7 @@
       "description": "URF121",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "95.248.10.4",
+      "ipv4": "79.4.124.23",
       "ipv6": null
     },
     {
@@ -4370,7 +4370,7 @@
       "description": "LU5FB CRR",
       "user_count": "000",
       "port": 42001,
-      "ipv4": "186.123.96.24",
+      "ipv4": "190.221.206.40",
       "ipv6": null
     },
     {
@@ -9265,7 +9265,7 @@
       "description": "ROSARIO LU5FB",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "186.123.96.24",
+      "ipv4": "190.221.206.40",
       "ipv6": null
     },
     {
@@ -15997,7 +15997,7 @@
       "description": "Only VW-mode",
       "user_count": "000",
       "port": 42002,
-      "ipv4": "193.159.40.85",
+      "ipv4": "193.159.38.253",
       "ipv6": "2003:c9:8fff:44da:e228:6dff:fe74:b559"
     },
     {
@@ -16019,7 +16019,7 @@
       "description": "Bayern",
       "user_count": "000",
       "port": 42004,
-      "ipv4": "193.159.40.85",
+      "ipv4": "193.159.38.253",
       "ipv6": "2003:c9:8fff:44da:e228:6dff:fe74:b559"
     },
     {
