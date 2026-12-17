@@ -123,8 +123,8 @@
       "use_xx_prefix": false,
       "description": "MARRAS",
       "user_count": "000",
-      "port": 42201,
-      "ipv4": "57.128.190.202",
+      "port": 42001,
+      "ipv4": "51.195.202.172",
       "ipv6": null
     },
     {
@@ -233,8 +233,8 @@
       "use_xx_prefix": false,
       "description": "YorkshireNet",
       "user_count": "000",
-      "port": 42005,
-      "ipv4": "78.110.165.36",
+      "port": 42000,
+      "ipv4": "78.110.165.56",
       "ipv6": null
     },
     {
@@ -372,12 +372,12 @@
     {
       "designator": "00041",
       "country": "GB",
-      "name": "cumbriaCQ4",
+      "name": "Scotland CCQ",
       "use_xx_prefix": false,
-      "description": "CumbriaCQ4",
+      "description": "Scotland CCQ",
       "user_count": "000",
-      "port": 42100,
-      "ipv4": "89.240.4.99",
+      "port": 42000,
+      "ipv4": "57.128.190.202",
       "ipv6": null
     },
     {
@@ -477,6 +477,17 @@
       "user_count": "000",
       "port": 42495,
       "ipv4": "81.150.10.62",
+      "ipv6": null
+    },
+    {
+      "designator": "00053",
+      "country": "PL",
+      "name": "XLX039",
+      "use_xx_prefix": false,
+      "description": "XLX039",
+      "user_count": "000",
+      "port": 42004,
+      "ipv4": "31.62.4.100",
       "ipv6": null
     },
     {
@@ -840,7 +851,7 @@
       "user_count": "000",
       "port": 42000,
       "ipv4": "209.225.101.170",
-      "ipv6": null
+      "ipv6": "2606:4700:3036::ac43:9053"
     },
     {
       "designator": "00105",
@@ -927,7 +938,7 @@
       "description": "URF121",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "87.9.251.1",
+      "ipv4": "95.248.10.4",
       "ipv6": null
     },
     {
@@ -999,9 +1010,9 @@
     {
       "designator": "00131",
       "country": "US",
-      "name": "XLX131",
+      "name": "XLX131 CenWis",
       "use_xx_prefix": false,
-      "description": "CenWis XLX131",
+      "description": "XLX131 CenWis",
       "user_count": "000",
       "port": 42000,
       "ipv4": "68.115.14.213",
@@ -1263,9 +1274,9 @@
     {
       "designator": "00184",
       "country": "PL",
-      "name": "GRODZISK",
+      "name": "URFGRM",
       "use_xx_prefix": false,
-      "description": "Grodzisk Maz.",
+      "description": "URFGRM",
       "user_count": "000",
       "port": 42000,
       "ipv4": "83.238.162.244",
@@ -1301,7 +1312,7 @@
       "description": "HItach",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "153.175.206.251",
+      "ipv4": "153.164.33.128",
       "ipv6": null
     },
     {
@@ -1415,6 +1426,17 @@
       "ipv6": null
     },
     {
+      "designator": "00219",
+      "country": "US",
+      "name": "URF219",
+      "use_xx_prefix": false,
+      "description": "URF219",
+      "user_count": "000",
+      "port": 42000,
+      "ipv4": "44.27.17.136",
+      "ipv6": null
+    },
+    {
       "designator": "00222",
       "country": "BH",
       "name": "AGDX",
@@ -1445,17 +1467,6 @@
       "user_count": "000",
       "port": 42000,
       "ipv4": "174.179.188.206",
-      "ipv6": null
-    },
-    {
-      "designator": "00231",
-      "country": "IT",
-      "name": "XLX231",
-      "use_xx_prefix": false,
-      "description": "TG22202-BM",
-      "user_count": "000",
-      "port": 43000,
-      "ipv4": "94.32.71.16",
       "ipv6": null
     },
     {
@@ -1499,18 +1510,7 @@
       "description": "Hitachi245",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "153.175.206.251",
-      "ipv6": null
-    },
-    {
-      "designator": "00247",
-      "country": "GB",
-      "name": "URF247",
-      "use_xx_prefix": false,
-      "description": "URF247",
-      "user_count": "000",
-      "port": 42000,
-      "ipv4": "172.236.8.198",
+      "ipv4": "153.164.33.128",
       "ipv6": null
     },
     {
@@ -1675,7 +1675,7 @@
       "description": "XLX 309",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "198.74.54.133",
+      "ipv4": "50.116.46.211",
       "ipv6": null
     },
     {
@@ -1774,7 +1774,7 @@
       "description": "XLX341",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "148.170.96.90",
+      "ipv4": "148.170.99.132",
       "ipv6": null
     },
     {
@@ -1954,6 +1954,17 @@
       "ipv6": null
     },
     {
+      "designator": "00441",
+      "country": "US",
+      "name": "NC 440",
+      "use_xx_prefix": false,
+      "description": "Linked System",
+      "user_count": "000",
+      "port": 42000,
+      "ipv4": "107.172.92.67",
+      "ipv6": null
+    },
+    {
       "designator": "00443",
       "country": "DE",
       "name": "XLX443",
@@ -2064,6 +2075,17 @@
       "ipv6": null
     },
     {
+      "designator": "00497",
+      "country": "NL",
+      "name": "URFEDR",
+      "use_xx_prefix": false,
+      "description": "URFEDR",
+      "user_count": "000",
+      "port": 42000,
+      "ipv4": "178.104.108.226",
+      "ipv6": null
+    },
+    {
       "designator": "00500",
       "country": "AU",
       "name": "XLX500",
@@ -2093,8 +2115,8 @@
       "description": "KB0WMA_YSF_REF",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "75.161.35.239",
-      "ipv6": "2605:59c8:f00:ed9a:d59c:294c:e1c3:8472"
+      "ipv4": "73.127.218.140",
+      "ipv6": "2601:8c0:100:ac0::83b9"
     },
     {
       "designator": "00506",
@@ -2315,17 +2337,6 @@
       "port": 42000,
       "ipv4": "195.35.19.189",
       "ipv6": "2a02:4780:14:23a7::1"
-    },
-    {
-      "designator": "00600",
-      "country": "AQ",
-      "name": "ColdXLX",
-      "use_xx_prefix": true,
-      "description": "Small and cozy",
-      "user_count": "000",
-      "port": 42600,
-      "ipv4": "45.138.25.115",
-      "ipv6": null
     },
     {
       "designator": "00607",
@@ -2797,7 +2808,7 @@
       "description": "Houston XLX827",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "207.148.3.18",
+      "ipv4": "64.177.225.0",
       "ipv6": null
     },
     {
@@ -2808,7 +2819,7 @@
       "description": "FLEXIBLE RADIO",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "45.32.86.110",
+      "ipv4": "45.63.57.4",
       "ipv6": null
     },
     {
@@ -3017,8 +3028,8 @@
       "description": "URF938",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "86.186.109.228",
-      "ipv6": "2a00:23c8:fa75:c501:e65f:1ff:fed1:b7ba"
+      "ipv4": "86.185.1.226",
+      "ipv6": null
     },
     {
       "designator": "00940",
@@ -3095,6 +3106,17 @@
       "user_count": "000",
       "port": 42000,
       "ipv4": "66.218.38.105",
+      "ipv6": null
+    },
+    {
+      "designator": "00994",
+      "country": "GB",
+      "name": "URF994",
+      "use_xx_prefix": false,
+      "description": "URF994",
+      "user_count": "000",
+      "port": 42000,
+      "ipv4": "45.32.181.77",
       "ipv6": null
     },
     {
@@ -3186,6 +3208,17 @@
       "ipv6": null
     },
     {
+      "designator": "01233",
+      "country": "US",
+      "name": "STARVALLEY-WY",
+      "use_xx_prefix": false,
+      "description": "N7MSM-YSF",
+      "user_count": "000",
+      "port": 42000,
+      "ipv4": "198.71.60.78",
+      "ipv6": null
+    },
+    {
       "designator": "01234",
       "country": "GB",
       "name": "Staffordshire",
@@ -3248,7 +3281,7 @@
       "description": "Turk Konferans",
       "user_count": "000",
       "port": 42453,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -3336,7 +3369,7 @@
       "description": "Home reflector",
       "user_count": "000",
       "port": 42002,
-      "ipv4": "188.28.116.205",
+      "ipv4": "188.29.98.10",
       "ipv6": null
     },
     {
@@ -3479,7 +3512,7 @@
       "description": "Turkiye 1923",
       "user_count": "000",
       "port": 42923,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -3556,7 +3589,7 @@
       "description": "URF208",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "213.186.34.50",
+      "ipv4": "51.68.235.95",
       "ipv6": null
     },
     {
@@ -3579,6 +3612,17 @@
       "user_count": "000",
       "port": 42002,
       "ipv4": "98.237.174.89",
+      "ipv6": null
+    },
+    {
+      "designator": "02272",
+      "country": "US",
+      "name": "NMLRN-LINK",
+      "use_xx_prefix": false,
+      "description": "",
+      "user_count": "000",
+      "port": 42000,
+      "ipv4": "44.15.7.5",
       "ipv6": null
     },
     {
@@ -3692,6 +3736,17 @@
       "ipv6": null
     },
     {
+      "designator": "02563",
+      "country": "US",
+      "name": "The-Mail-Room",
+      "use_xx_prefix": false,
+      "description": "W6LAD",
+      "user_count": "000",
+      "port": 42002,
+      "ipv4": "104.247.145.90",
+      "ipv6": null
+    },
+    {
       "designator": "02725",
       "country": "US",
       "name": "HAYABUSA1",
@@ -3721,7 +3776,7 @@
       "description": "YSF Samsun",
       "user_count": "000",
       "port": 42055,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -3732,7 +3787,7 @@
       "description": "YSF Tekirdag",
       "user_count": "000",
       "port": 42059,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -3777,6 +3832,17 @@
       "user_count": "000",
       "port": 42000,
       "ipv4": "45.79.222.143",
+      "ipv6": null
+    },
+    {
+      "designator": "03115",
+      "country": "US",
+      "name": "URF-03115",
+      "use_xx_prefix": false,
+      "description": "AlohaNet ARES",
+      "user_count": "000",
+      "port": 42001,
+      "ipv4": "71.114.76.141",
       "ipv6": null
     },
     {
@@ -3832,6 +3898,17 @@
       "user_count": "000",
       "port": 42000,
       "ipv4": "46.18.143.151",
+      "ipv6": null
+    },
+    {
+      "designator": "03340",
+      "country": "MX",
+      "name": "FreeDMR 3340",
+      "use_xx_prefix": false,
+      "description": "FDMR TG 3340",
+      "user_count": "000",
+      "port": 42000,
+      "ipv4": "160.34.217.165",
       "ipv6": null
     },
     {
@@ -3989,28 +4066,6 @@
       "ipv6": null
     },
     {
-      "designator": "05030",
-      "country": "US",
-      "name": "KK7GKG PIN",
-      "use_xx_prefix": false,
-      "description": "KK7GKG/1",
-      "user_count": "000",
-      "port": 42000,
-      "ipv4": "205.121.52.123",
-      "ipv6": null
-    },
-    {
-      "designator": "05031",
-      "country": "US",
-      "name": "KK7GKG SA",
-      "use_xx_prefix": false,
-      "description": "KK7GKG/2",
-      "user_count": "000",
-      "port": 42000,
-      "ipv4": "205.121.52.125",
-      "ipv6": null
-    },
-    {
       "designator": "05050",
       "country": "AU",
       "name": "FD-TG505",
@@ -4041,6 +4096,17 @@
       "user_count": "000",
       "port": 42000,
       "ipv4": "213.171.208.97",
+      "ipv6": null
+    },
+    {
+      "designator": "05519",
+      "country": "CA",
+      "name": "URF519",
+      "use_xx_prefix": false,
+      "description": "URF519",
+      "user_count": "000",
+      "port": 42000,
+      "ipv4": "99.236.132.17",
       "ipv6": null
     },
     {
@@ -4088,6 +4154,17 @@
       "ipv6": null
     },
     {
+      "designator": "06248",
+      "country": "AR",
+      "name": "NAHU_PRUEB",
+      "use_xx_prefix": false,
+      "description": "Public test",
+      "user_count": "000",
+      "port": 42050,
+      "ipv4": "190.50.122.177",
+      "ipv6": null
+    },
+    {
       "designator": "06317",
       "country": "GB",
       "name": "CHASE-ROOM",
@@ -4095,7 +4172,7 @@
       "description": "chaseroom",
       "user_count": "000",
       "port": 42250,
-      "ipv4": "86.172.151.233",
+      "ipv4": "81.156.14.48",
       "ipv6": null
     },
     {
@@ -4381,7 +4458,7 @@
       "description": "Laval Q.C.",
       "user_count": "000",
       "port": 42002,
-      "ipv4": "24.200.98.147",
+      "ipv4": "96.20.50.59",
       "ipv6": null
     },
     {
@@ -4426,6 +4503,17 @@
       "user_count": "000",
       "port": 42000,
       "ipv4": "93.240.83.53",
+      "ipv6": null
+    },
+    {
+      "designator": "07670",
+      "country": "US",
+      "name": "SouthDakota",
+      "use_xx_prefix": false,
+      "description": "South Dakota",
+      "user_count": "000",
+      "port": 42000,
+      "ipv4": "216.16.42.87",
       "ipv6": null
     },
     {
@@ -4550,6 +4638,17 @@
       "ipv6": null
     },
     {
+      "designator": "07941",
+      "country": "US",
+      "name": "WMRA",
+      "use_xx_prefix": false,
+      "description": "WMRA",
+      "user_count": "000",
+      "port": 42000,
+      "ipv4": "104.207.155.223",
+      "ipv6": null
+    },
+    {
       "designator": "08000",
       "country": "GB",
       "name": "HARC",
@@ -4557,7 +4656,7 @@
       "description": "HighfieldsARC",
       "user_count": "000",
       "port": 42003,
-      "ipv4": "81.131.117.134",
+      "ipv4": "86.144.61.38",
       "ipv6": null
     },
     {
@@ -4591,6 +4690,17 @@
       "user_count": "000",
       "port": 42002,
       "ipv4": "44.27.135.30",
+      "ipv6": null
+    },
+    {
+      "designator": "08207",
+      "country": "US",
+      "name": "URFHOU",
+      "use_xx_prefix": false,
+      "description": "URFHOU",
+      "user_count": "000",
+      "port": 42000,
+      "ipv4": "64.177.225.0",
       "ipv6": null
     },
     {
@@ -4882,8 +4992,8 @@
     {
       "designator": "10176",
       "country": "US",
-      "name": "DigitalAmeric",
-      "use_xx_prefix": false,
+      "name": "Digi-America",
+      "use_xx_prefix": true,
       "description": "DigitalAmerica",
       "user_count": "000",
       "port": 42000,
@@ -4931,7 +5041,7 @@
       "description": "FunasssyLand",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "122.16.192.182",
+      "ipv4": "124.87.97.85",
       "ipv6": null
     },
     {
@@ -4953,7 +5063,7 @@
       "description": "pYSF3 DV-GR3",
       "user_count": "000",
       "port": 42005,
-      "ipv4": "46.12.230.142",
+      "ipv4": "46.12.10.89",
       "ipv6": null
     },
     {
@@ -4997,7 +5107,7 @@
       "description": "YO5KAW-Radio c",
       "user_count": "000",
       "port": 42002,
-      "ipv4": "188.27.183.97",
+      "ipv4": "188.27.181.254",
       "ipv6": null
     },
     {
@@ -5097,6 +5207,17 @@
       "user_count": "000",
       "port": 42000,
       "ipv4": "178.183.82.24",
+      "ipv6": null
+    },
+    {
+      "designator": "11121",
+      "country": "PL",
+      "name": "POLSKA",
+      "use_xx_prefix": false,
+      "description": "POLSKI - YSF",
+      "user_count": "000",
+      "port": 42010,
+      "ipv4": "185.237.161.170",
       "ipv6": null
     },
     {
@@ -5201,9 +5322,9 @@
     {
       "designator": "11902",
       "country": "US",
-      "name": "XLX902",
+      "name": "XLX902 W4MLB",
       "use_xx_prefix": false,
-      "description": "W4MIF XLX902",
+      "description": "W4MLB-PCARS",
       "user_count": "000",
       "port": 42002,
       "ipv4": "65.35.142.174",
@@ -5331,17 +5452,6 @@
       "ipv6": null
     },
     {
-      "designator": "12829",
-      "country": "US",
-      "name": "HOODSTOCK",
-      "use_xx_prefix": false,
-      "description": "",
-      "user_count": "000",
-      "port": 42000,
-      "ipv4": "107.201.91.106",
-      "ipv6": null
-    },
-    {
       "designator": "12920",
       "country": "PR",
       "name": "KP3AV-Systems",
@@ -5350,17 +5460,6 @@
       "user_count": "000",
       "port": 43000,
       "ipv4": "70.45.228.29",
-      "ipv6": null
-    },
-    {
-      "designator": "13041",
-      "country": "US",
-      "name": "TEXAS-MRN-X",
-      "use_xx_prefix": false,
-      "description": "MRN",
-      "user_count": "000",
-      "port": 42000,
-      "ipv4": "45.33.22.225",
       "ipv6": null
     },
     {
@@ -5547,7 +5646,7 @@
       "description": "CHAT",
       "user_count": "000",
       "port": 42009,
-      "ipv4": "109.60.12.64",
+      "ipv4": "109.60.12.175",
       "ipv6": null
     },
     {
@@ -5635,7 +5734,7 @@
       "description": "Cross Counties",
       "user_count": "000",
       "port": 42002,
-      "ipv4": "86.147.15.160",
+      "ipv4": "86.140.197.118",
       "ipv6": null
     },
     {
@@ -5899,7 +5998,7 @@
       "description": "YSF :17810",
       "user_count": "000",
       "port": 42002,
-      "ipv4": "94.70.108.149",
+      "ipv4": "2.84.231.13",
       "ipv6": null
     },
     {
@@ -5939,11 +6038,11 @@
       "designator": "18181",
       "country": "BE",
       "name": "XLXLUS",
-      "use_xx_prefix": true,
+      "use_xx_prefix": false,
       "description": "YSF reflector",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "148.113.148.18",
+      "ipv4": "57.129.200.217",
       "ipv6": null
     },
     {
@@ -6020,7 +6119,7 @@
       "description": "XLX Reflector",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "88.5.110.188",
+      "ipv4": "88.5.104.105",
       "ipv6": null
     },
     {
@@ -6031,7 +6130,7 @@
       "description": "XLX Reflector",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "81.33.32.19",
+      "ipv4": "81.33.33.223",
       "ipv6": "2606:4700:3035::6815:338d"
     },
     {
@@ -6207,7 +6306,7 @@
       "description": "GR-C4FM-REFL",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "178.59.75.27",
+      "ipv4": "46.198.191.25",
       "ipv6": null
     },
     {
@@ -6240,7 +6339,7 @@
       "description": "HELLAS-ADNDMR",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "78.51.250.216",
+      "ipv4": "77.189.84.231",
       "ipv6": null
     },
     {
@@ -6328,7 +6427,7 @@
       "description": "YSF",
       "user_count": "000",
       "port": 42002,
-      "ipv4": "79.130.127.0",
+      "ipv4": "79.130.34.246",
       "ipv6": null
     },
     {
@@ -6406,6 +6505,17 @@
       "user_count": "000",
       "port": 42000,
       "ipv4": "31.187.227.32",
+      "ipv6": null
+    },
+    {
+      "designator": "20460",
+      "country": "GB",
+      "name": "GB7OK-LONDON",
+      "use_xx_prefix": false,
+      "description": "BROMLEY RG UK",
+      "user_count": "000",
+      "port": 42000,
+      "ipv4": "213.31.111.157",
       "ipv6": null
     },
     {
@@ -6515,7 +6625,7 @@
       "description": "LincsLink",
       "user_count": "000",
       "port": 42002,
-      "ipv4": "86.145.83.89",
+      "ipv4": "86.138.189.135",
       "ipv6": null
     },
     {
@@ -6527,6 +6637,17 @@
       "user_count": "000",
       "port": 42003,
       "ipv4": "79.107.29.98",
+      "ipv6": null
+    },
+    {
+      "designator": "20963",
+      "country": "JP",
+      "name": "TOHON-LINK",
+      "use_xx_prefix": false,
+      "description": "Tohon Friends",
+      "user_count": "000",
+      "port": 42000,
+      "ipv4": "162.216.114.84",
       "ipv6": null
     },
     {
@@ -6684,6 +6805,17 @@
       "ipv6": null
     },
     {
+      "designator": "21408",
+      "country": "ES",
+      "name": "GARDE",
+      "use_xx_prefix": false,
+      "description": "GRUPO GARDE",
+      "user_count": "000",
+      "port": 42000,
+      "ipv4": "80.103.16.23",
+      "ipv6": null
+    },
+    {
       "designator": "21409",
       "country": "ES",
       "name": "ES-FUSION-II",
@@ -6713,7 +6845,7 @@
       "description": "QSO QSLs CERTs",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "79.112.77.132",
+      "ipv4": "79.112.60.255",
       "ipv6": null
     },
     {
@@ -6908,7 +7040,7 @@
       "country": "ES",
       "name": "radioclubAREX",
       "use_xx_prefix": true,
-      "description": "radioclubAREX",
+      "description": "radioclub arex",
       "user_count": "000",
       "port": 42000,
       "ipv4": "188.127.171.21",
@@ -7142,7 +7274,7 @@
       "description": "MP Matrix",
       "user_count": "000",
       "port": 42022,
-      "ipv4": "79.42.153.238",
+      "ipv4": "79.46.191.49",
       "ipv6": null
     },
     {
@@ -7153,7 +7285,7 @@
       "description": "YSFReflector",
       "user_count": "000",
       "port": 42005,
-      "ipv4": "87.0.252.116",
+      "ipv4": "87.9.251.2",
       "ipv6": null
     },
     {
@@ -7170,11 +7302,11 @@
     {
       "designator": "22202",
       "country": "IT",
-      "name": "IS0 Sardegna",
+      "name": "IS0-Sardegna",
       "use_xx_prefix": false,
       "description": "TG22202-BM",
       "user_count": "000",
-      "port": 42000,
+      "port": 43000,
       "ipv4": "94.32.71.16",
       "ipv6": null
     },
@@ -7285,7 +7417,7 @@
       "description": "",
       "user_count": "000",
       "port": 42100,
-      "ipv4": "95.248.172.115",
+      "ipv4": "80.180.31.42",
       "ipv6": null
     },
     {
@@ -7340,7 +7472,7 @@
       "description": "URF288",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "87.2.195.8",
+      "ipv4": "79.27.92.27",
       "ipv6": null
     },
     {
@@ -7373,7 +7505,7 @@
       "description": "Test YSF Room",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "79.28.181.159",
+      "ipv4": "213.45.172.10",
       "ipv6": null
     },
     {
@@ -7520,6 +7652,17 @@
       "ipv6": null
     },
     {
+      "designator": "22297",
+      "country": "IT",
+      "name": "PANTELLERIA",
+      "use_xx_prefix": false,
+      "description": "Pantelleria",
+      "user_count": "000",
+      "port": 42000,
+      "ipv4": "77.32.126.165",
+      "ipv6": null
+    },
+    {
       "designator": "22299",
       "country": "IT",
       "name": "COMMNET",
@@ -7539,6 +7682,17 @@
       "user_count": "000",
       "port": 42000,
       "ipv4": "82.165.139.66",
+      "ipv6": null
+    },
+    {
+      "designator": "22398",
+      "country": "IT",
+      "name": "SVX DOLOMITI",
+      "use_xx_prefix": false,
+      "description": "Bridge 2231436",
+      "user_count": "000",
+      "port": 42115,
+      "ipv4": "46.234.217.59",
       "ipv6": null
     },
     {
@@ -7626,7 +7780,7 @@
       "description": "Scanner gruppo",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "87.17.76.145",
+      "ipv4": "79.52.35.117",
       "ipv6": null
     },
     {
@@ -7817,6 +7971,17 @@
       "ipv6": null
     },
     {
+      "designator": "23234",
+      "country": "DE",
+      "name": "DG7ABL XLX",
+      "use_xx_prefix": false,
+      "description": "DG7ABL XLX",
+      "user_count": "000",
+      "port": 42000,
+      "ipv4": "128.140.34.135",
+      "ipv6": "2a0a:4cc0:c1:f308:94e5:a9ff:fea8:c8f3"
+    },
+    {
       "designator": "23278",
       "country": "DE",
       "name": "DA1SR",
@@ -7890,7 +8055,7 @@
       "description": "RC SATELITE",
       "user_count": "000",
       "port": 42002,
-      "ipv4": "187.202.54.44",
+      "ipv4": "187.202.71.207",
       "ipv6": null
     },
     {
@@ -8054,8 +8219,19 @@
       "use_xx_prefix": false,
       "description": "CUMBRIACQ",
       "user_count": "000",
-      "port": 42100,
+      "port": 42000,
       "ipv4": "57.128.190.202",
+      "ipv6": null
+    },
+    {
+      "designator": "23535",
+      "country": "GB",
+      "name": "cumbriaCQ-VEX",
+      "use_xx_prefix": false,
+      "description": "cumbriaCQ-VEX",
+      "user_count": "000",
+      "port": 42000,
+      "ipv4": "51.195.202.172",
       "ipv6": null
     },
     {
@@ -8180,6 +8356,17 @@
       "ipv6": null
     },
     {
+      "designator": "24100",
+      "country": "GB",
+      "name": "URFBUX",
+      "use_xx_prefix": false,
+      "description": "URFBUX",
+      "user_count": "000",
+      "port": 42000,
+      "ipv4": "89.22.197.39",
+      "ipv6": null
+    },
+    {
       "designator": "24160",
       "country": "AU",
       "name": "AUS REPEATER",
@@ -8275,7 +8462,7 @@
       "description": "Staffs YSF",
       "user_count": "000",
       "port": 42002,
-      "ipv4": "86.141.64.79",
+      "ipv4": "109.145.69.139",
       "ipv6": null
     },
     {
@@ -8517,7 +8704,7 @@
       "description": "YSF Legnica",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "57.128.208.118",
+      "ipv4": "212.127.90.120",
       "ipv6": null
     },
     {
@@ -8771,7 +8958,7 @@
       "user_count": "000",
       "port": 42000,
       "ipv4": null,
-      "ipv6": "2001:9e8:343a:3c00:8aa2:9eff:fe8b:e708"
+      "ipv6": "2001:9e8:3425:e000:8aa2:9eff:fe8b:e708"
     },
     {
       "designator": "26299",
@@ -8972,6 +9159,17 @@
       "ipv6": null
     },
     {
+      "designator": "26555",
+      "country": "PL",
+      "name": "YSF-26555 WWL",
+      "use_xx_prefix": false,
+      "description": "YSF-26555 WWL",
+      "user_count": "000",
+      "port": 42000,
+      "ipv4": "91.134.132.221",
+      "ipv6": "2001:41d0:305:2100::55da"
+    },
+    {
       "designator": "26765",
       "country": "IT",
       "name": "URF26765",
@@ -9012,7 +9210,7 @@
       "description": "",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "79.184.78.218",
+      "ipv4": "79.184.155.169",
       "ipv6": null
     },
     {
@@ -9214,6 +9412,17 @@
       "ipv6": null
     },
     {
+      "designator": "28117",
+      "country": "CA",
+      "name": "XLX792",
+      "use_xx_prefix": false,
+      "description": "Arrowsmith XLX",
+      "user_count": "000",
+      "port": 42000,
+      "ipv4": "207.81.22.206",
+      "ipv6": null
+    },
+    {
       "designator": "28128",
       "country": "ES",
       "name": "SALAANDALUCIA",
@@ -9276,7 +9485,7 @@
       "description": "C4FM CUNEO",
       "user_count": "000",
       "port": 42002,
-      "ipv4": "79.17.212.84",
+      "ipv4": "79.28.82.80",
       "ipv6": null
     },
     {
@@ -9331,7 +9540,7 @@
       "description": "GREECE SV1HAB",
       "user_count": "000",
       "port": 42002,
-      "ipv4": "94.65.195.24",
+      "ipv4": "79.131.183.23",
       "ipv6": null
     },
     {
@@ -9386,7 +9595,7 @@
       "description": "Wakefield UK",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "109.181.137.246",
+      "ipv4": "109.158.153.250",
       "ipv6": null
     },
     {
@@ -9408,7 +9617,7 @@
       "description": "YSF Adana",
       "user_count": "000",
       "port": 42001,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -9419,7 +9628,7 @@
       "description": "YSF Adiyaman",
       "user_count": "000",
       "port": 42002,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -9430,7 +9639,7 @@
       "description": "YSF Afyon",
       "user_count": "000",
       "port": 42003,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -9441,7 +9650,7 @@
       "description": "YSF Agri",
       "user_count": "000",
       "port": 42004,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -9452,7 +9661,7 @@
       "description": "YSF Amasya",
       "user_count": "000",
       "port": 42005,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -9463,7 +9672,7 @@
       "description": "YSF Ankara",
       "user_count": "000",
       "port": 42006,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -9474,7 +9683,7 @@
       "description": "YSF Antalya",
       "user_count": "000",
       "port": 42007,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -9485,7 +9694,7 @@
       "description": "YSF Artvin",
       "user_count": "000",
       "port": 42008,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -9496,7 +9705,7 @@
       "description": "YSF Aydin",
       "user_count": "000",
       "port": 42009,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -9507,7 +9716,7 @@
       "description": "YSF Balikesir",
       "user_count": "000",
       "port": 42010,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -9518,7 +9727,7 @@
       "description": "YSF Bilecik",
       "user_count": "000",
       "port": 42011,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -9529,7 +9738,7 @@
       "description": "YSF Bingol",
       "user_count": "000",
       "port": 42012,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -9540,7 +9749,7 @@
       "description": "YSF Bitlis",
       "user_count": "000",
       "port": 42013,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -9551,7 +9760,7 @@
       "description": "YSF Bolu",
       "user_count": "000",
       "port": 42014,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -9562,7 +9771,7 @@
       "description": "YSF Burdur",
       "user_count": "000",
       "port": 42015,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -9573,7 +9782,7 @@
       "description": "YSF Bursa",
       "user_count": "000",
       "port": 42016,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -9584,7 +9793,7 @@
       "description": "YSF Canakkale",
       "user_count": "000",
       "port": 42017,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -9595,7 +9804,7 @@
       "description": "YSF Cankiri",
       "user_count": "000",
       "port": 42018,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -9606,7 +9815,7 @@
       "description": "YSF Corum",
       "user_count": "000",
       "port": 42019,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -9617,7 +9826,7 @@
       "description": "YSF Denizli",
       "user_count": "000",
       "port": 42020,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -9628,7 +9837,7 @@
       "description": "Diyarbakir",
       "user_count": "000",
       "port": 42021,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -9639,7 +9848,7 @@
       "description": "YSF Edirne",
       "user_count": "000",
       "port": 42022,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -9650,7 +9859,7 @@
       "description": "YSF Elazig",
       "user_count": "000",
       "port": 42023,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -9661,7 +9870,7 @@
       "description": "YSF Erzincan",
       "user_count": "000",
       "port": 42024,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -9672,7 +9881,7 @@
       "description": "YSF Erzurum",
       "user_count": "000",
       "port": 42025,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -9683,7 +9892,7 @@
       "description": "YSF Eskisehir",
       "user_count": "000",
       "port": 42026,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -9694,7 +9903,7 @@
       "description": "YSF Gaziantep",
       "user_count": "000",
       "port": 42027,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -9705,7 +9914,7 @@
       "description": "YSF Giresun",
       "user_count": "000",
       "port": 42028,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -9716,7 +9925,7 @@
       "description": "YSF Gumushane",
       "user_count": "000",
       "port": 42029,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -9727,7 +9936,7 @@
       "description": "YSF Hakkari",
       "user_count": "000",
       "port": 42030,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -9738,7 +9947,7 @@
       "description": "YSF Hatay",
       "user_count": "000",
       "port": 42031,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -9749,7 +9958,7 @@
       "description": "YSF Isparta",
       "user_count": "000",
       "port": 42032,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -9760,7 +9969,7 @@
       "description": "YSF Mersin",
       "user_count": "000",
       "port": 42033,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -9771,7 +9980,7 @@
       "description": "YSF Istanbul",
       "user_count": "000",
       "port": 42034,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -9782,7 +9991,7 @@
       "description": "YSF Izmir",
       "user_count": "000",
       "port": 42035,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -9793,7 +10002,7 @@
       "description": "YSF Kars",
       "user_count": "000",
       "port": 42036,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -9804,7 +10013,7 @@
       "description": "YSF Kastamonu",
       "user_count": "000",
       "port": 42037,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -9815,7 +10024,7 @@
       "description": "YSF Kayseri",
       "user_count": "000",
       "port": 42038,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -9826,7 +10035,7 @@
       "description": "Kirklareli",
       "user_count": "000",
       "port": 42039,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -9837,7 +10046,7 @@
       "description": "YSF Kirsehir",
       "user_count": "000",
       "port": 42040,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -9848,7 +10057,7 @@
       "description": "YSF Kocaeli",
       "user_count": "000",
       "port": 42041,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -9859,7 +10068,7 @@
       "description": "YSF Konya",
       "user_count": "000",
       "port": 42042,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -9870,7 +10079,7 @@
       "description": "YSF Kutahya",
       "user_count": "000",
       "port": 42043,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -9881,7 +10090,7 @@
       "description": "YSF Malatya",
       "user_count": "000",
       "port": 42044,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -9892,7 +10101,7 @@
       "description": "YSF Manisa",
       "user_count": "000",
       "port": 42045,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -9903,7 +10112,7 @@
       "description": "YSF K Maras",
       "user_count": "000",
       "port": 42046,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -9914,7 +10123,7 @@
       "description": "YSF Mardin",
       "user_count": "000",
       "port": 42047,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -9925,7 +10134,7 @@
       "description": "YSF Mugla",
       "user_count": "000",
       "port": 42048,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -9936,7 +10145,7 @@
       "description": "YSF Mus",
       "user_count": "000",
       "port": 42049,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -9947,7 +10156,7 @@
       "description": "YSF Nevsehir",
       "user_count": "000",
       "port": 42050,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -9958,7 +10167,7 @@
       "description": "YSF Nigde",
       "user_count": "000",
       "port": 42051,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -9969,7 +10178,7 @@
       "description": "YSF Ordu",
       "user_count": "000",
       "port": 42052,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -9980,7 +10189,7 @@
       "description": "YSF Rize",
       "user_count": "000",
       "port": 42053,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -9991,7 +10200,7 @@
       "description": "YSF Sakarya",
       "user_count": "000",
       "port": 42054,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -10013,7 +10222,7 @@
       "description": "YSF Siirt",
       "user_count": "000",
       "port": 42056,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -10024,7 +10233,7 @@
       "description": "YSF Sinop",
       "user_count": "000",
       "port": 42057,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -10035,7 +10244,7 @@
       "description": "YSF Sivas",
       "user_count": "000",
       "port": 42058,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -10057,7 +10266,7 @@
       "description": "YSF Tokat",
       "user_count": "000",
       "port": 42060,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -10068,7 +10277,7 @@
       "description": "YSF Trabzon",
       "user_count": "000",
       "port": 42061,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -10079,7 +10288,7 @@
       "description": "YSF Tunceli",
       "user_count": "000",
       "port": 42062,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -10090,7 +10299,7 @@
       "description": "YSF Sanliurfa",
       "user_count": "000",
       "port": 42063,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -10101,7 +10310,7 @@
       "description": "YSF Usak",
       "user_count": "000",
       "port": 42064,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -10112,7 +10321,7 @@
       "description": "YSF Van",
       "user_count": "000",
       "port": 42065,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -10123,7 +10332,7 @@
       "description": "YSF Yozgat",
       "user_count": "000",
       "port": 42066,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -10134,7 +10343,7 @@
       "description": "YSF Zonguldak",
       "user_count": "000",
       "port": 42067,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -10145,7 +10354,7 @@
       "description": "YSF Aksaray",
       "user_count": "000",
       "port": 42068,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -10156,7 +10365,7 @@
       "description": "YSF Bayburt",
       "user_count": "000",
       "port": 42069,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -10167,7 +10376,7 @@
       "description": "YSF Karaman",
       "user_count": "000",
       "port": 42070,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -10178,7 +10387,7 @@
       "description": "YSF Kirikkale",
       "user_count": "000",
       "port": 42071,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -10189,7 +10398,7 @@
       "description": "YSF Batman",
       "user_count": "000",
       "port": 42072,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -10200,7 +10409,7 @@
       "description": "YSF Sirnak",
       "user_count": "000",
       "port": 42073,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -10211,7 +10420,7 @@
       "description": "YSF Bartin",
       "user_count": "000",
       "port": 42074,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -10222,7 +10431,7 @@
       "description": "YSF Ardahan",
       "user_count": "000",
       "port": 42075,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -10233,7 +10442,7 @@
       "description": "YSF Igdir",
       "user_count": "000",
       "port": 42076,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -10244,7 +10453,7 @@
       "description": "URFYLV",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "88.224.110.33",
+      "ipv4": "88.243.171.221",
       "ipv6": "2a01:4f8:271:5a5c::"
     },
     {
@@ -10255,7 +10464,7 @@
       "description": "YSF Karabuk",
       "user_count": "000",
       "port": 42078,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -10266,7 +10475,7 @@
       "description": "YSF Kilis",
       "user_count": "000",
       "port": 42079,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -10277,7 +10486,7 @@
       "description": "YSF Osmaniye",
       "user_count": "000",
       "port": 42080,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -10288,7 +10497,7 @@
       "description": "YSF Duzce",
       "user_count": "000",
       "port": 42081,
-      "ipv4": "89.23.93.145",
+      "ipv4": "151.250.94.150",
       "ipv6": null
     },
     {
@@ -10321,15 +10530,15 @@
       "description": "YSF Bremen",
       "user_count": "000",
       "port": 42003,
-      "ipv4": "90.186.115.238",
+      "ipv4": "90.186.115.140",
       "ipv6": null
     },
     {
       "designator": "28804",
       "country": "GB",
-      "name": "NWFG5",
+      "name": "GB7LA",
       "use_xx_prefix": false,
-      "description": "NWFG5",
+      "description": "GB7LA",
       "user_count": "000",
       "port": 42000,
       "ipv4": "154.61.61.38",
@@ -10398,7 +10607,7 @@
       "description": "Experimental",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "89.143.175.119",
+      "ipv4": "89.142.232.118",
       "ipv6": null
     },
     {
@@ -10541,7 +10750,7 @@
       "description": "Leftish Chat",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "207.244.241.137",
+      "ipv4": "207.244.224.229",
       "ipv6": null
     },
     {
@@ -10618,7 +10827,7 @@
       "description": "REFLEC-MURCIA",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "88.17.186.75",
+      "ipv4": "88.23.111.246",
       "ipv6": null
     },
     {
@@ -10842,6 +11051,17 @@
       "ipv6": null
     },
     {
+      "designator": "31257",
+      "country": "US",
+      "name": "NEARC",
+      "use_xx_prefix": true,
+      "description": "NEARC CROSS",
+      "user_count": "000",
+      "port": 42000,
+      "ipv4": "32.220.185.108",
+      "ipv6": null
+    },
+    {
       "designator": "31269",
       "country": "US",
       "name": "WMTG",
@@ -10960,7 +11180,7 @@
       "user_count": "000",
       "port": 42000,
       "ipv4": "52.23.107.220",
-      "ipv6": "2600:1f18:ecc:6f00:863c:f0b6:9de2:b086"
+      "ipv6": null
     },
     {
       "designator": "31349",
@@ -11257,7 +11477,7 @@
       "user_count": "000",
       "port": 42100,
       "ipv4": "52.23.107.220",
-      "ipv6": "2600:1f18:ecc:6f00:863c:f0b6:9de2:b086"
+      "ipv6": null
     },
     {
       "designator": "31678",
@@ -11355,7 +11575,7 @@
       "description": "FOX HOUSE",
       "user_count": "000",
       "port": 42001,
-      "ipv4": "151.26.154.249",
+      "ipv4": "91.254.241.115",
       "ipv6": null
     },
     {
@@ -11411,6 +11631,17 @@
       "user_count": "000",
       "port": 42000,
       "ipv4": "79.29.55.232",
+      "ipv6": null
+    },
+    {
+      "designator": "32250",
+      "country": "US",
+      "name": "URFJAX",
+      "use_xx_prefix": false,
+      "description": "URFJAX",
+      "user_count": "000",
+      "port": 42000,
+      "ipv4": "3.82.79.112",
       "ipv6": null
     },
     {
@@ -11865,6 +12096,17 @@
       "ipv6": null
     },
     {
+      "designator": "36633",
+      "country": "US",
+      "name": "K9RUF Repeatr",
+      "use_xx_prefix": false,
+      "description": "RPT 147.240",
+      "user_count": "000",
+      "port": 42002,
+      "ipv4": "24.1.146.3",
+      "ipv6": null
+    },
+    {
       "designator": "36905",
       "country": "US",
       "name": "XLX239",
@@ -11942,6 +12184,17 @@
       "ipv6": null
     },
     {
+      "designator": "37300",
+      "country": "US",
+      "name": "URF373",
+      "use_xx_prefix": false,
+      "description": "URF373",
+      "user_count": "000",
+      "port": 42000,
+      "ipv4": "138.197.217.135",
+      "ipv6": null
+    },
+    {
       "designator": "37398",
       "country": "US",
       "name": "RFARC",
@@ -11960,7 +12213,7 @@
       "description": "CDP DX Team",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "79.14.147.158",
+      "ipv4": "95.244.129.68",
       "ipv6": null
     },
     {
@@ -12074,6 +12327,17 @@
       "ipv6": null
     },
     {
+      "designator": "40000",
+      "country": "FR",
+      "name": "LANDES",
+      "use_xx_prefix": true,
+      "description": "LANDES",
+      "user_count": "000",
+      "port": 42000,
+      "ipv4": "82.165.140.8",
+      "ipv6": null
+    },
+    {
       "designator": "40045",
       "country": "US",
       "name": "NEKRoom",
@@ -12114,7 +12378,7 @@
       "description": "SCANIA TEAM",
       "user_count": "000",
       "port": 42007,
-      "ipv4": "79.131.80.146",
+      "ipv4": "85.73.210.109",
       "ipv6": null
     },
     {
@@ -12224,7 +12488,29 @@
       "description": "ONDATELEMATICA",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "79.49.179.173",
+      "ipv4": "82.59.131.65",
+      "ipv6": null
+    },
+    {
+      "designator": "41414",
+      "country": "US",
+      "name": "KF0ZYR",
+      "use_xx_prefix": false,
+      "description": "MO",
+      "user_count": "000",
+      "port": 42000,
+      "ipv4": "138.197.71.67",
+      "ipv6": null
+    },
+    {
+      "designator": "41417",
+      "country": "US",
+      "name": "URFMKE",
+      "use_xx_prefix": false,
+      "description": "URFMKE",
+      "user_count": "000",
+      "port": 42000,
+      "ipv4": "172.238.188.161",
       "ipv6": null
     },
     {
@@ -12334,7 +12620,7 @@
       "description": "Tri State Area",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "75.229.162.4",
+      "ipv4": "75.229.165.40",
       "ipv6": null
     },
     {
@@ -12426,17 +12712,6 @@
       "ipv6": null
     },
     {
-      "designator": "42243",
-      "country": "FR",
-      "name": "YSF-TG20843",
-      "use_xx_prefix": false,
-      "description": "pYSF3",
-      "user_count": "000",
-      "port": 42243,
-      "ipv4": "147.79.100.223",
-      "ipv6": null
-    },
-    {
       "designator": "42270",
       "country": "FR",
       "name": "YSF-TEST",
@@ -12474,7 +12749,7 @@
       "country": "FR",
       "name": "YSF-NORD",
       "use_xx_prefix": false,
-      "description": "pYSF3",
+      "description": "YSF-Nord-59",
       "user_count": "000",
       "port": 42294,
       "ipv4": "147.79.100.223",
@@ -12756,6 +13031,17 @@
       "ipv6": null
     },
     {
+      "designator": "43571",
+      "country": "US",
+      "name": "W0WBT-ROOM",
+      "use_xx_prefix": false,
+      "description": "Place to talk",
+      "user_count": "000",
+      "port": 42395,
+      "ipv4": "50.35.21.120",
+      "ipv6": null
+    },
+    {
       "designator": "43646",
       "country": "PH",
       "name": "CVARRN",
@@ -12802,7 +13088,7 @@
     {
       "designator": "43715",
       "country": "KZ",
-      "name": "XLX888",
+      "name": "XLX777",
       "use_xx_prefix": false,
       "description": "XLX reflector",
       "user_count": "000",
@@ -12917,7 +13203,7 @@
       "description": "Lokale Gruppe",
       "user_count": "000",
       "port": 42003,
-      "ipv4": "77.12.209.166",
+      "ipv4": "77.181.57.64",
       "ipv6": null
     },
     {
@@ -13357,7 +13643,7 @@
       "description": "Pepino Link",
       "user_count": "000",
       "port": 42003,
-      "ipv4": "72.50.57.7",
+      "ipv4": "72.50.60.244",
       "ipv6": null
     },
     {
@@ -13566,7 +13852,7 @@
       "description": "YSF PIRS",
       "user_count": "000",
       "port": 42395,
-      "ipv4": "31.189.209.88",
+      "ipv4": "31.189.240.46",
       "ipv6": null
     },
     {
@@ -14226,7 +14512,7 @@
       "description": "GB-H1L8RE",
       "user_count": "000",
       "port": 42002,
-      "ipv4": "95.147.125.174",
+      "ipv4": "95.147.101.37",
       "ipv6": null
     },
     {
@@ -14249,6 +14535,17 @@
       "user_count": "000",
       "port": 42000,
       "ipv4": "183.88.224.213",
+      "ipv6": null
+    },
+    {
+      "designator": "52001",
+      "country": "TH",
+      "name": "10WATTS",
+      "use_xx_prefix": false,
+      "description": "10Watts E25NO",
+      "user_count": "000",
+      "port": 42000,
+      "ipv4": "103.91.204.59",
       "ipv6": null
     },
     {
@@ -14384,6 +14681,17 @@
       "ipv6": null
     },
     {
+      "designator": "52812",
+      "country": "MX",
+      "name": "RTORITTE",
+      "use_xx_prefix": false,
+      "description": "Monterrey",
+      "user_count": "000",
+      "port": 42000,
+      "ipv4": "189.152.90.20",
+      "ipv6": null
+    },
+    {
       "designator": "52909",
       "country": "TH",
       "name": "XLX909 YSF",
@@ -14425,6 +14733,17 @@
       "user_count": "000",
       "port": 42003,
       "ipv4": "57.131.25.19",
+      "ipv6": null
+    },
+    {
+      "designator": "53280",
+      "country": "ES",
+      "name": "BALEARES",
+      "use_xx_prefix": false,
+      "description": "Islas Baleares",
+      "user_count": "000",
+      "port": 42000,
+      "ipv4": "82.223.54.35",
       "ipv6": null
     },
     {
@@ -14534,7 +14853,7 @@
       "description": "Radio Club",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "83.105.108.133",
+      "ipv4": "80.176.111.92",
       "ipv6": null
     },
     {
@@ -14611,7 +14930,7 @@
       "description": "XLX647-YSF",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "58.8.190.158",
+      "ipv4": "110.169.143.127",
       "ipv6": null
     },
     {
@@ -14787,7 +15106,7 @@
       "description": "YSF-Reflektor",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "79.247.190.62",
+      "ipv4": "87.152.160.210",
       "ipv6": "2003:e9:f7ff:332c:3681:c4ff:fe19:a0b2"
     },
     {
@@ -14798,7 +15117,7 @@
       "description": "YSF-Reflektor",
       "user_count": "000",
       "port": 42032,
-      "ipv4": "79.247.190.62",
+      "ipv4": "87.152.160.210",
       "ipv6": "2003:e9:f7ff:332c:3681:c4ff:fe19:a0b2"
     },
     {
@@ -14809,7 +15128,7 @@
       "description": "YSF-Reflektor",
       "user_count": "000",
       "port": 42033,
-      "ipv4": "79.247.190.62",
+      "ipv4": "87.152.160.210",
       "ipv6": "2003:e9:f7ff:332c:3681:c4ff:fe19:a0b2"
     },
     {
@@ -15011,6 +15330,17 @@
       "ipv6": null
     },
     {
+      "designator": "59273",
+      "country": "US",
+      "name": "XLX418",
+      "use_xx_prefix": false,
+      "description": "M17 experement",
+      "user_count": "000",
+      "port": 42000,
+      "ipv4": "47.181.192.141",
+      "ipv6": null
+    },
+    {
       "designator": "59309",
       "country": "AU",
       "name": "Albury Chat",
@@ -15150,7 +15480,7 @@
       "description": "GB3AG YSF Link",
       "user_count": "000",
       "port": 42002,
-      "ipv4": "2.103.231.74",
+      "ipv4": "92.21.60.177",
       "ipv6": null
     },
     {
@@ -15271,7 +15601,7 @@
       "description": "Brundall RG",
       "user_count": "000",
       "port": 42001,
-      "ipv4": "86.186.109.228",
+      "ipv4": "86.185.1.226",
       "ipv6": null
     },
     {
@@ -15667,8 +15997,8 @@
       "description": "Only VW-mode",
       "user_count": "000",
       "port": 42002,
-      "ipv4": "87.178.168.234",
-      "ipv6": "2003:c9:8fff:405d:e228:6dff:fe74:b559"
+      "ipv4": "193.159.38.253",
+      "ipv6": "2003:c9:8fff:2c2c:e228:6dff:fe74:b559"
     },
     {
       "designator": "65083",
@@ -15678,8 +16008,8 @@
       "description": "Test",
       "user_count": "000",
       "port": 42003,
-      "ipv4": "87.178.168.234",
-      "ipv6": "2003:c9:8fff:405d:e228:6dff:fe74:b559"
+      "ipv4": "193.159.38.253",
+      "ipv6": "2003:c9:8fff:2c2c:e228:6dff:fe74:b559"
     },
     {
       "designator": "65084",
@@ -15689,8 +16019,8 @@
       "description": "Bayern",
       "user_count": "000",
       "port": 42004,
-      "ipv4": "87.178.168.234",
-      "ipv6": "2003:c9:8fff:405d:e228:6dff:fe74:b559"
+      "ipv4": "193.159.40.85",
+      "ipv6": "2003:c9:8fff:44da:e228:6dff:fe74:b559"
     },
     {
       "designator": "65085",
@@ -15700,8 +16030,8 @@
       "description": "Munich",
       "user_count": "000",
       "port": 42005,
-      "ipv4": "87.178.168.234",
-      "ipv6": "2003:c9:8fff:405d:e228:6dff:fe74:b559"
+      "ipv4": "193.159.38.253",
+      "ipv6": "2003:c9:8fff:2c2c:e228:6dff:fe74:b559"
     },
     {
       "designator": "65102",
@@ -15770,6 +16100,17 @@
       "ipv6": null
     },
     {
+      "designator": "66396",
+      "country": "US",
+      "name": "XLX020",
+      "use_xx_prefix": false,
+      "description": "XLX020",
+      "user_count": "000",
+      "port": 42000,
+      "ipv4": "66.175.215.217",
+      "ipv6": null
+    },
+    {
       "designator": "66483",
       "country": "US",
       "name": "AARN-YSF",
@@ -15777,6 +16118,28 @@
       "description": "AARN YSF Ref",
       "user_count": "000",
       "port": 42000,
+      "ipv4": "44.27.143.69",
+      "ipv6": null
+    },
+    {
+      "designator": "66484",
+      "country": "US",
+      "name": "AARN-NETS",
+      "use_xx_prefix": true,
+      "description": "AARN Net Link",
+      "user_count": "000",
+      "port": 42002,
+      "ipv4": "44.27.143.69",
+      "ipv6": null
+    },
+    {
+      "designator": "66485",
+      "country": "US",
+      "name": "AARN-DVNZ",
+      "use_xx_prefix": true,
+      "description": "AARN to DVNZ",
+      "user_count": "000",
+      "port": 42004,
       "ipv4": "44.27.143.69",
       "ipv6": null
     },
@@ -16133,6 +16496,17 @@
       "ipv6": null
     },
     {
+      "designator": "69635",
+      "country": "TH",
+      "name": "BANGKOK-YSF",
+      "use_xx_prefix": false,
+      "description": "THAILAND",
+      "user_count": "000",
+      "port": 42000,
+      "ipv4": "103.91.205.89",
+      "ipv6": null
+    },
+    {
       "designator": "69696",
       "country": "GB",
       "name": "LAAS-CLAN",
@@ -16141,6 +16515,17 @@
       "user_count": "000",
       "port": 42020,
       "ipv4": "51.11.37.229",
+      "ipv6": null
+    },
+    {
+      "designator": "69716",
+      "country": "US",
+      "name": "SiouxFalls",
+      "use_xx_prefix": false,
+      "description": "Sioux Falls SD",
+      "user_count": "000",
+      "port": 42001,
+      "ipv4": "216.16.42.87",
       "ipv6": null
     },
     {
@@ -16194,8 +16579,8 @@
       "use_xx_prefix": false,
       "description": "Yorkshire Net",
       "user_count": "000",
-      "port": 42002,
-      "ipv4": "78.110.165.36",
+      "port": 42001,
+      "ipv4": "78.110.165.56",
       "ipv6": null
     },
     {
@@ -16229,6 +16614,28 @@
       "user_count": "000",
       "port": 42000,
       "ipv4": "201.205.49.129",
+      "ipv6": null
+    },
+    {
+      "designator": "71201",
+      "country": "US",
+      "name": "GOODOLEBOYS",
+      "use_xx_prefix": false,
+      "description": "AE5MR ROOM",
+      "user_count": "000",
+      "port": 42000,
+      "ipv4": "69.164.195.192",
+      "ipv6": "2600:3c00::2000:d6ff:fe40:bf2"
+    },
+    {
+      "designator": "71266",
+      "country": "US",
+      "name": "N1OMJ-MULTI",
+      "use_xx_prefix": false,
+      "description": "N1OMJ Multi",
+      "user_count": "000",
+      "port": 42000,
+      "ipv4": "24.61.244.98",
       "ipv6": null
     },
     {
@@ -16371,8 +16778,8 @@
       "description": "Sao Paulo",
       "user_count": "000",
       "port": 42001,
-      "ipv4": "179.225.179.205",
-      "ipv6": "2804:7f0:b771:1f15:6f73:128f:5abc:b5c7"
+      "ipv4": "177.197.110.200",
+      "ipv6": "2804:7f0:b771:2096:9133:ebbe:843:6621"
     },
     {
       "designator": "72407",
@@ -16382,8 +16789,8 @@
       "description": "SP link",
       "user_count": "000",
       "port": 42100,
-      "ipv4": "179.225.179.205",
-      "ipv6": "2804:7f0:b771:1f15:6f73:128f:5abc:b5c7"
+      "ipv4": "177.197.110.200",
+      "ipv6": "2804:7f0:b771:2096:9133:ebbe:843:6621"
     },
     {
       "designator": "72420",
@@ -16800,7 +17207,7 @@
       "description": "Kloenschnack",
       "user_count": "000",
       "port": 42002,
-      "ipv4": "91.56.87.213",
+      "ipv4": "91.56.85.66",
       "ipv6": null
     },
     {
@@ -16998,7 +17405,7 @@
       "description": "XLX reflector",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "114.185.197.167",
+      "ipv4": "220.108.198.225",
       "ipv6": null
     },
     {
@@ -17075,7 +17482,7 @@
       "description": "dvbr.net",
       "user_count": "000",
       "port": 42777,
-      "ipv4": "94.141.97.97",
+      "ipv4": "93.95.227.114",
       "ipv6": null
     },
     {
@@ -17185,7 +17592,7 @@
       "description": "",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "81.190.16.64",
+      "ipv4": "62.141.232.109",
       "ipv6": null
     },
     {
@@ -17218,7 +17625,7 @@
       "description": "",
       "user_count": "000",
       "port": 42002,
-      "ipv4": "81.190.16.64",
+      "ipv4": "62.141.232.109",
       "ipv6": null
     },
     {
@@ -17318,6 +17725,17 @@
       "user_count": "000",
       "port": 42000,
       "ipv4": "194.156.156.165",
+      "ipv6": null
+    },
+    {
+      "designator": "80100",
+      "country": "US",
+      "name": "MI-UT Link",
+      "use_xx_prefix": false,
+      "description": "MI TO UT",
+      "user_count": "000",
+      "port": 42002,
+      "ipv4": "98.250.33.169",
       "ipv6": null
     },
     {
@@ -17548,7 +17966,7 @@
       "description": "XLXSOM",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "45.33.73.221",
+      "ipv4": "64.222.239.177",
       "ipv6": null
     },
     {
@@ -17647,7 +18065,7 @@
       "description": "N6XZN A",
       "user_count": "000",
       "port": 42002,
-      "ipv4": "76.169.214.0",
+      "ipv4": "66.74.201.148",
       "ipv6": null
     },
     {
@@ -17713,7 +18131,7 @@
       "description": "YSF Sachen",
       "user_count": "000",
       "port": 42001,
-      "ipv4": "109.104.48.251",
+      "ipv4": "109.104.53.188",
       "ipv6": "2a02:238:f017:46f:36e1:a9ff:fe02:d798"
     },
     {
@@ -17736,17 +18154,6 @@
       "user_count": "000",
       "port": 42000,
       "ipv4": "66.179.80.40",
-      "ipv6": null
-    },
-    {
-      "designator": "84242",
-      "country": "US",
-      "name": "URFDIG",
-      "use_xx_prefix": false,
-      "description": "URFDIG",
-      "user_count": "000",
-      "port": 42000,
-      "ipv4": "149.56.147.144",
       "ipv6": null
     },
     {
@@ -17829,7 +18236,7 @@
     {
       "designator": "85088",
       "country": "US",
-      "name": "Dynamic 88",
+      "name": "N9UV/R",
       "use_xx_prefix": false,
       "description": "N9UV Repeater",
       "user_count": "000",
@@ -18003,6 +18410,17 @@
       "ipv6": null
     },
     {
+      "designator": "87318",
+      "country": "PL",
+      "name": "SR8UVC",
+      "use_xx_prefix": false,
+      "description": "YSF CHOTYLOW",
+      "user_count": "000",
+      "port": 42000,
+      "ipv4": "185.237.161.170",
+      "ipv6": null
+    },
+    {
       "designator": "87327",
       "country": "CN",
       "name": "SHLK",
@@ -18043,7 +18461,7 @@
       "description": "IR8UCW YSF REF",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "82.91.136.28",
+      "ipv4": "79.19.140.162",
       "ipv6": null
     },
     {
@@ -18109,7 +18527,7 @@
       "description": "PDARC Ref",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "96.2.160.28",
+      "ipv4": "208.107.208.33",
       "ipv6": null
     },
     {
@@ -18203,12 +18621,12 @@
     {
       "designator": "88888",
       "country": "GB",
-      "name": "cumbriaCQ3",
+      "name": "cumbriaCQ-921",
       "use_xx_prefix": false,
-      "description": "cumbriaCQ3",
+      "description": "cumbriaCQ-921",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "89.240.4.99",
+      "ipv4": "57.128.190.202",
       "ipv6": null
     },
     {
@@ -18240,7 +18658,7 @@
       "use_xx_prefix": false,
       "description": "cumbriaCQ2-URF",
       "user_count": "000",
-      "port": 42100,
+      "port": 42000,
       "ipv4": "57.128.190.202",
       "ipv6": null
     },
@@ -18293,10 +18711,10 @@
       "country": "US",
       "name": "KB1NE",
       "use_xx_prefix": false,
-      "description": "New England",
+      "description": "NE Wireless",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "104.236.92.130",
+      "ipv4": "142.202.190.36",
       "ipv6": null
     },
     {
@@ -18313,7 +18731,7 @@
     {
       "designator": "90000",
       "country": "RU",
-      "name": "Club-618",
+      "name": "XLX995",
       "use_xx_prefix": false,
       "description": "",
       "user_count": "000",
@@ -18747,7 +19165,7 @@
       "description": "KE6UPI",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "72.134.238.36",
+      "ipv4": "108.61.206.156",
       "ipv6": null
     },
     {
@@ -18891,6 +19309,17 @@
       "user_count": "000",
       "port": 42000,
       "ipv4": "185.177.59.32",
+      "ipv6": null
+    },
+    {
+      "designator": "98625",
+      "country": "GB",
+      "name": "CityandSticks",
+      "use_xx_prefix": false,
+      "description": "CityandSticks",
+      "user_count": "000",
+      "port": 42000,
+      "ipv4": "82.14.43.248",
       "ipv6": null
     },
     {
@@ -19077,7 +19506,7 @@
       "description": "tommumford.uk",
       "user_count": "000",
       "port": 42002,
-      "ipv4": "90.253.84.75",
+      "ipv4": "83.105.245.124",
       "ipv6": null
     },
     {
