@@ -938,7 +938,7 @@
       "description": "URF121",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "79.4.124.23",
+      "ipv4": "82.88.0.128",
       "ipv6": null
     },
     {
@@ -2801,17 +2801,6 @@
       "ipv6": null
     },
     {
-      "designator": "00827",
-      "country": "US",
-      "name": "XLX827",
-      "use_xx_prefix": false,
-      "description": "Houston XLX827",
-      "user_count": "000",
-      "port": 42000,
-      "ipv4": "64.177.225.0",
-      "ipv6": null
-    },
-    {
       "designator": "00835",
       "country": "US",
       "name": "FLEXRADIO",
@@ -4638,17 +4627,6 @@
       "ipv6": null
     },
     {
-      "designator": "07941",
-      "country": "US",
-      "name": "WMRA",
-      "use_xx_prefix": false,
-      "description": "WMRA",
-      "user_count": "000",
-      "port": 42000,
-      "ipv4": "162.255.119.159",
-      "ipv6": null
-    },
-    {
       "designator": "08000",
       "country": "GB",
       "name": "HARC",
@@ -5646,7 +5624,7 @@
       "description": "CHAT",
       "user_count": "000",
       "port": 42009,
-      "ipv4": "109.60.12.175",
+      "ipv4": "109.60.14.172",
       "ipv6": null
     },
     {
@@ -7280,12 +7258,12 @@
     {
       "designator": "22200",
       "country": "IT",
-      "name": "C4FM-ELBA",
-      "use_xx_prefix": false,
+      "name": "ADIGE",
+      "use_xx_prefix": true,
       "description": "YSFReflector",
       "user_count": "000",
       "port": 42005,
-      "ipv4": "87.9.251.2",
+      "ipv4": "82.88.0.128",
       "ipv6": null
     },
     {
@@ -10453,7 +10431,7 @@
       "description": "URFYLV",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "88.243.171.221",
+      "ipv4": "78.169.106.253",
       "ipv6": "2a01:4f8:271:5a5c::"
     },
     {
