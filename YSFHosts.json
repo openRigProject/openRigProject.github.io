@@ -2116,7 +2116,7 @@
       "user_count": "000",
       "port": 42000,
       "ipv4": "73.127.218.140",
-      "ipv6": "2601:8c0:100:ac0::7b29"
+      "ipv6": "2601:8c0:100:ac0::83b9"
     },
     {
       "designator": "00506",
@@ -7990,6 +7990,17 @@
       "user_count": "000",
       "port": 42000,
       "ipv4": "87.106.56.50",
+      "ipv6": null
+    },
+    {
+      "designator": "23402",
+      "country": "GB",
+      "name": "2rf.UK",
+      "use_xx_prefix": false,
+      "description": "UK Multimode",
+      "user_count": "000",
+      "port": 42002,
+      "ipv4": "51.195.202.172",
       "ipv6": null
     },
     {
@@ -17218,7 +17229,7 @@
       "description": "Kloenschnack",
       "user_count": "000",
       "port": 42002,
-      "ipv4": "91.56.85.66",
+      "ipv4": "91.56.90.112",
       "ipv6": null
     },
     {
