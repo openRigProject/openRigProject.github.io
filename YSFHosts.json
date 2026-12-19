@@ -6295,7 +6295,7 @@
       "description": "GR-C4FM-REFL",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "178.59.147.27",
+      "ipv4": "89.210.1.198",
       "ipv6": null
     },
     {
@@ -7032,7 +7032,7 @@
       "description": "radioclub arex",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "188.127.171.21",
+      "ipv4": "143.47.45.133",
       "ipv6": null
     },
     {
@@ -11103,6 +11103,17 @@
       "user_count": "000",
       "port": 42003,
       "ipv4": "186.123.100.105",
+      "ipv6": null
+    },
+    {
+      "designator": "31310",
+      "country": "AR",
+      "name": "AR-ARG-ATLANT",
+      "use_xx_prefix": false,
+      "description": "AR-Costa-Atlan",
+      "user_count": "000",
+      "port": 42000,
+      "ipv4": null,
       "ipv6": null
     },
     {
