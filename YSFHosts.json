@@ -2726,9 +2726,9 @@
     {
       "designator": "00803",
       "country": "US",
-      "name": "XLX803",
+      "name": "CloverLink803",
       "use_xx_prefix": false,
-      "description": "XLX reflector",
+      "description": "Clover SC Link",
       "user_count": "000",
       "port": 42000,
       "ipv4": "45.79.192.149",
@@ -2737,9 +2737,9 @@
     {
       "designator": "00804",
       "country": "US",
-      "name": "XLX804",
+      "name": "CloverLink804",
       "use_xx_prefix": false,
-      "description": "XLX reflector",
+      "description": "Clover SC Link",
       "user_count": "000",
       "port": 42000,
       "ipv4": "45.79.195.149",
@@ -7993,6 +7993,17 @@
       "ipv6": null
     },
     {
+      "designator": "23402",
+      "country": "GB",
+      "name": "2RF.UK",
+      "use_xx_prefix": false,
+      "description": "UK Multimode",
+      "user_count": "000",
+      "port": 42002,
+      "ipv4": "57.128.190.202",
+      "ipv6": null
+    },
+    {
       "designator": "23426",
       "country": "GB",
       "name": "FreeSTAR UK",
@@ -11108,12 +11119,12 @@
     {
       "designator": "31310",
       "country": "AR",
-      "name": "AR-ARG-ATLANT",
+      "name": "ATLANTICA",
       "use_xx_prefix": false,
-      "description": "AR-Costa-Atlan",
+      "description": "CostaAtlantica",
       "user_count": "000",
       "port": 42000,
-      "ipv4": null,
+      "ipv4": "186.61.101.150",
       "ipv6": null
     },
     {
