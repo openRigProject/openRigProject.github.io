@@ -7461,7 +7461,7 @@
       "description": "URF288",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "79.27.92.27",
+      "ipv4": "79.42.5.62",
       "ipv6": null
     },
     {
@@ -7993,17 +7993,6 @@
       "ipv6": null
     },
     {
-      "designator": "23402",
-      "country": "GB",
-      "name": "2rf.UK",
-      "use_xx_prefix": false,
-      "description": "UK Multimode",
-      "user_count": "000",
-      "port": 42002,
-      "ipv4": "51.195.202.172",
-      "ipv6": null
-    },
-    {
       "designator": "23426",
       "country": "GB",
       "name": "FreeSTAR UK",
@@ -8242,7 +8231,7 @@
       "description": "JA2FYO YSF",
       "user_count": "000",
       "port": 43000,
-      "ipv4": "14.133.14.88",
+      "ipv4": "115.39.188.70",
       "ipv6": null
     },
     {
@@ -9210,7 +9199,7 @@
       "description": "",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "79.184.166.207",
+      "ipv4": "79.184.105.123",
       "ipv6": null
     },
     {
@@ -13214,7 +13203,7 @@
       "description": "Lokale Gruppe",
       "user_count": "000",
       "port": 42003,
-      "ipv4": "77.179.69.7",
+      "ipv4": "77.12.79.23",
       "ipv6": null
     },
     {
@@ -16019,8 +16008,8 @@
       "description": "Only VW-mode",
       "user_count": "000",
       "port": 42002,
-      "ipv4": "91.16.226.22",
-      "ipv6": "2003:c9:8fff:2e2a:e228:6dff:fe74:b559"
+      "ipv4": "91.16.237.168",
+      "ipv6": "2003:c9:8fff:ce6:e228:6dff:fe74:b559"
     },
     {
       "designator": "65083",
@@ -16030,8 +16019,8 @@
       "description": "Test",
       "user_count": "000",
       "port": 42003,
-      "ipv4": "91.16.226.22",
-      "ipv6": "2003:c9:8fff:2e2a:e228:6dff:fe74:b559"
+      "ipv4": "91.16.237.168",
+      "ipv6": "2003:c9:8fff:ce6:e228:6dff:fe74:b559"
     },
     {
       "designator": "65084",
@@ -16041,8 +16030,8 @@
       "description": "Bayern",
       "user_count": "000",
       "port": 42004,
-      "ipv4": "91.16.226.22",
-      "ipv6": "2003:c9:8fff:2e2a:e228:6dff:fe74:b559"
+      "ipv4": "91.16.237.168",
+      "ipv6": "2003:c9:8fff:ce6:e228:6dff:fe74:b559"
     },
     {
       "designator": "65085",
@@ -16052,8 +16041,8 @@
       "description": "Munich",
       "user_count": "000",
       "port": 42005,
-      "ipv4": "91.16.226.22",
-      "ipv6": "2003:c9:8fff:2e2a:e228:6dff:fe74:b559"
+      "ipv4": "91.16.237.168",
+      "ipv6": "2003:c9:8fff:ce6:e228:6dff:fe74:b559"
     },
     {
       "designator": "65102",
