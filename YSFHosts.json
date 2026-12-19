@@ -2020,6 +2020,17 @@
       "ipv6": null
     },
     {
+      "designator": "00463",
+      "country": "CZ",
+      "name": "XLX463",
+      "use_xx_prefix": false,
+      "description": "Czech Multimod",
+      "user_count": "000",
+      "port": 42000,
+      "ipv4": "78.108.110.37",
+      "ipv6": null
+    },
+    {
       "designator": "00479",
       "country": "US",
       "name": "Arkansas NW",
@@ -6295,7 +6306,7 @@
       "description": "GR-C4FM-REFL",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "89.210.1.198",
+      "ipv4": "78.87.139.136",
       "ipv6": null
     },
     {
