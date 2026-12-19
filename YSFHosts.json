@@ -4414,7 +4414,7 @@
       "description": "MEADOWLAKES CA",
       "user_count": "000",
       "port": 42005,
-      "ipv4": "23.29.12.251",
+      "ipv4": "23.29.8.186",
       "ipv6": null
     },
     {
@@ -5019,7 +5019,7 @@
       "description": "FunasssyLand",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "124.87.97.85",
+      "ipv4": "153.165.130.107",
       "ipv6": null
     },
     {
@@ -6328,7 +6328,7 @@
       "description": "HELLAS-ADNDMR",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "78.51.235.149",
+      "ipv4": "78.51.176.166",
       "ipv6": null
     },
     {
@@ -8947,7 +8947,7 @@
       "user_count": "000",
       "port": 42000,
       "ipv4": null,
-      "ipv6": "2001:9e8:342f:fb00:8aa2:9eff:fe8b:e708"
+      "ipv6": "2001:9e8:343a:8c00:8aa2:9eff:fe8b:e708"
     },
     {
       "designator": "26299",
@@ -16008,8 +16008,8 @@
       "description": "Only VW-mode",
       "user_count": "000",
       "port": 42002,
-      "ipv4": "91.16.237.168",
-      "ipv6": "2003:c9:8fff:ce6:e228:6dff:fe74:b559"
+      "ipv4": "87.178.165.182",
+      "ipv6": "2003:c9:8fff:10a1:e228:6dff:fe74:b559"
     },
     {
       "designator": "65083",
@@ -16019,8 +16019,8 @@
       "description": "Test",
       "user_count": "000",
       "port": 42003,
-      "ipv4": "91.16.237.168",
-      "ipv6": "2003:c9:8fff:ce6:e228:6dff:fe74:b559"
+      "ipv4": "87.178.165.182",
+      "ipv6": "2003:c9:8fff:10a1:e228:6dff:fe74:b559"
     },
     {
       "designator": "65084",
@@ -16030,8 +16030,8 @@
       "description": "Bayern",
       "user_count": "000",
       "port": 42004,
-      "ipv4": "91.16.237.168",
-      "ipv6": "2003:c9:8fff:ce6:e228:6dff:fe74:b559"
+      "ipv4": "87.178.165.182",
+      "ipv6": "2003:c9:8fff:10a1:e228:6dff:fe74:b559"
     },
     {
       "designator": "65085",
@@ -16041,8 +16041,8 @@
       "description": "Munich",
       "user_count": "000",
       "port": 42005,
-      "ipv4": "91.16.237.168",
-      "ipv6": "2003:c9:8fff:ce6:e228:6dff:fe74:b559"
+      "ipv4": "87.178.165.182",
+      "ipv6": "2003:c9:8fff:10a1:e228:6dff:fe74:b559"
     },
     {
       "designator": "65102",
@@ -16790,7 +16790,7 @@
       "user_count": "000",
       "port": 42001,
       "ipv4": "177.197.110.200",
-      "ipv6": "2804:7f0:b771:2096:1bef:2abc:a378:8f95"
+      "ipv6": "2804:7f0:b771:2096:3507:a711:96d2:c77"
     },
     {
       "designator": "72407",
@@ -16801,7 +16801,7 @@
       "user_count": "000",
       "port": 42100,
       "ipv4": "177.197.110.200",
-      "ipv6": "2804:7f0:b771:2096:1bef:2abc:a378:8f95"
+      "ipv6": "2804:7f0:b771:2096:3507:a711:96d2:c77"
     },
     {
       "designator": "72420",
@@ -18142,7 +18142,7 @@
       "description": "YSF Sachen",
       "user_count": "000",
       "port": 42001,
-      "ipv4": "109.104.53.188",
+      "ipv4": "109.104.33.128",
       "ipv6": "2a02:238:f017:46f:36e1:a9ff:fe02:d798"
     },
     {
@@ -19019,7 +19019,7 @@
       "country": "IT",
       "name": "BAGHERIA",
       "use_xx_prefix": false,
-      "description": "BAGHERIA",
+      "description": "",
       "user_count": "000",
       "port": 42100,
       "ipv4": "81.56.72.184",
