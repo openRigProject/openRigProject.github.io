@@ -7813,7 +7813,7 @@
       "description": "Scanner gruppo",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "79.52.35.117",
+      "ipv4": "87.18.254.97",
       "ipv6": null
     },
     {
@@ -11326,6 +11326,17 @@
       "ipv6": null
     },
     {
+      "designator": "31414",
+      "country": "US",
+      "name": "URFMKE",
+      "use_xx_prefix": false,
+      "description": "URFMKE",
+      "user_count": "000",
+      "port": 42000,
+      "ipv4": "172.238.188.161",
+      "ipv6": null
+    },
+    {
       "designator": "31431",
       "country": "ES",
       "name": "ES_YSF_CTR",
@@ -12566,17 +12577,6 @@
       "user_count": "000",
       "port": 42000,
       "ipv4": "138.197.71.67",
-      "ipv6": null
-    },
-    {
-      "designator": "41417",
-      "country": "US",
-      "name": "URFMKE",
-      "use_xx_prefix": false,
-      "description": "URFMKE",
-      "user_count": "000",
-      "port": 42000,
-      "ipv4": "172.238.188.161",
       "ipv6": null
     },
     {
@@ -18538,7 +18538,7 @@
       "description": "IR8UCW YSF REF",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "79.19.140.162",
+      "ipv4": "95.252.151.119",
       "ipv6": null
     },
     {
