@@ -3065,6 +3065,17 @@
       "ipv6": null
     },
     {
+      "designator": "00946",
+      "country": "ES",
+      "name": "ULLASTRE",
+      "use_xx_prefix": false,
+      "description": "XLX946 Balears",
+      "user_count": "000",
+      "port": 42000,
+      "ipv4": "83.49.129.138",
+      "ipv6": null
+    },
+    {
       "designator": "00950",
       "country": "LU",
       "name": "XLX950",
@@ -6526,7 +6537,7 @@
       "description": "NB op YSF",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "31.187.227.32",
+      "ipv4": "31.201.38.109",
       "ipv6": null
     },
     {
@@ -9552,6 +9563,17 @@
       "user_count": "000",
       "port": 42000,
       "ipv4": "185.205.209.3",
+      "ipv6": null
+    },
+    {
+      "designator": "28410",
+      "country": "ES",
+      "name": "SIERRA-MAD",
+      "use_xx_prefix": false,
+      "description": "Sierra Madrid",
+      "user_count": "000",
+      "port": 42000,
+      "ipv4": "172.233.100.232",
       "ipv6": null
     },
     {
@@ -18923,7 +18945,7 @@
       "description": "GR SV9 CRETE",
       "user_count": "000",
       "port": 42010,
-      "ipv4": "79.107.132.255",
+      "ipv4": "94.66.9.71",
       "ipv6": null
     },
     {
