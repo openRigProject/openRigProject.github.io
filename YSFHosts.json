@@ -3670,6 +3670,17 @@
       "ipv6": null
     },
     {
+      "designator": "02358",
+      "country": "GB",
+      "name": "YSF-LONDON",
+      "use_xx_prefix": false,
+      "description": "London, UK",
+      "user_count": "000",
+      "port": 42000,
+      "ipv4": "77.68.25.66",
+      "ipv6": null
+    },
+    {
       "designator": "02359",
       "country": "GB",
       "name": "FreeDMR 2359",
@@ -5030,7 +5041,7 @@
       "description": "FunasssyLand",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "153.165.130.107",
+      "ipv4": "153.165.140.80",
       "ipv6": null
     },
     {
@@ -6339,7 +6350,7 @@
       "description": "HELLAS-ADNDMR",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "78.51.176.166",
+      "ipv4": "78.51.77.251",
       "ipv6": null
     },
     {
@@ -8969,7 +8980,7 @@
       "user_count": "000",
       "port": 42000,
       "ipv4": null,
-      "ipv6": "2001:9e8:343a:8c00:8aa2:9eff:fe8b:e708"
+      "ipv6": "2001:9e8:3404:6900:8aa2:9eff:fe8b:e708"
     },
     {
       "designator": "26299",
@@ -9221,7 +9232,7 @@
       "description": "",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "79.184.105.123",
+      "ipv4": "79.184.169.126",
       "ipv6": null
     },
     {
@@ -13236,7 +13247,7 @@
       "description": "Lokale Gruppe",
       "user_count": "000",
       "port": 42003,
-      "ipv4": "77.12.79.23",
+      "ipv4": "77.189.27.6",
       "ipv6": null
     },
     {
@@ -16041,8 +16052,8 @@
       "description": "Only VW-mode",
       "user_count": "000",
       "port": 42002,
-      "ipv4": "87.178.165.182",
-      "ipv6": "2003:c9:8fff:10a1:e228:6dff:fe74:b559"
+      "ipv4": "87.178.163.244",
+      "ipv6": "2003:c9:8fff:428d:e228:6dff:fe74:b559"
     },
     {
       "designator": "65083",
@@ -16052,8 +16063,8 @@
       "description": "Test",
       "user_count": "000",
       "port": 42003,
-      "ipv4": "87.178.165.182",
-      "ipv6": "2003:c9:8fff:10a1:e228:6dff:fe74:b559"
+      "ipv4": "87.178.163.244",
+      "ipv6": "2003:c9:8fff:428d:e228:6dff:fe74:b559"
     },
     {
       "designator": "65084",
@@ -16063,8 +16074,8 @@
       "description": "Bayern",
       "user_count": "000",
       "port": 42004,
-      "ipv4": "87.178.165.182",
-      "ipv6": "2003:c9:8fff:10a1:e228:6dff:fe74:b559"
+      "ipv4": "87.178.163.244",
+      "ipv6": "2003:c9:8fff:428d:e228:6dff:fe74:b559"
     },
     {
       "designator": "65085",
@@ -16074,8 +16085,8 @@
       "description": "Munich",
       "user_count": "000",
       "port": 42005,
-      "ipv4": "87.178.165.182",
-      "ipv6": "2003:c9:8fff:10a1:e228:6dff:fe74:b559"
+      "ipv4": "87.178.163.244",
+      "ipv6": "2003:c9:8fff:428d:e228:6dff:fe74:b559"
     },
     {
       "designator": "65102",
@@ -16823,7 +16834,7 @@
       "user_count": "000",
       "port": 42001,
       "ipv4": "177.197.110.200",
-      "ipv6": "2804:7f0:b771:2096:3507:a711:96d2:c77"
+      "ipv6": "2804:7f0:b771:2096:6a9:4d7a:1f6a:82ac"
     },
     {
       "designator": "72407",
@@ -16834,7 +16845,7 @@
       "user_count": "000",
       "port": 42100,
       "ipv4": "177.197.110.200",
-      "ipv6": "2804:7f0:b771:2096:3507:a711:96d2:c77"
+      "ipv6": "2804:7f0:b771:2096:6a9:4d7a:1f6a:82ac"
     },
     {
       "designator": "72420",
@@ -18121,7 +18132,7 @@
       "user_count": "000",
       "port": 42000,
       "ipv4": "23.129.32.82",
-      "ipv6": "2602:fed2:7305::1"
+      "ipv6": "2602:fed2:fc0::29"
     },
     {
       "designator": "83623",
