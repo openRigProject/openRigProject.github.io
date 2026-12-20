@@ -2977,6 +2977,17 @@
       "ipv6": null
     },
     {
+      "designator": "00926",
+      "country": "GB",
+      "name": "Xlx926",
+      "use_xx_prefix": false,
+      "description": "XLX YSF NWFG",
+      "user_count": "000",
+      "port": 42000,
+      "ipv4": "193.237.158.138",
+      "ipv6": null
+    },
+    {
       "designator": "00927",
       "country": "US",
       "name": "URF927",
@@ -3852,7 +3863,7 @@
       "use_xx_prefix": false,
       "description": "AlohaNet ARES",
       "user_count": "000",
-      "port": 42001,
+      "port": 42002,
       "ipv4": "71.114.76.141",
       "ipv6": null
     },
@@ -5657,7 +5668,7 @@
       "description": "CHAT",
       "user_count": "000",
       "port": 42009,
-      "ipv4": "109.60.14.172",
+      "ipv4": "88.207.75.145",
       "ipv6": null
     },
     {
@@ -10556,17 +10567,6 @@
       "ipv6": null
     },
     {
-      "designator": "28804",
-      "country": "GB",
-      "name": "GB7LA",
-      "use_xx_prefix": false,
-      "description": "GB7LA",
-      "user_count": "000",
-      "port": 42000,
-      "ipv4": "154.61.61.38",
-      "ipv6": null
-    },
-    {
       "designator": "28868",
       "country": "PL",
       "name": "TROJMIASTO",
@@ -12012,7 +12012,7 @@
       "country": "FR",
       "name": "YSF-LinuxFr",
       "use_xx_prefix": false,
-      "description": "Linux-french",
+      "description": "Linux-France",
       "user_count": "000",
       "port": 42000,
       "ipv4": "82.65.127.86",
@@ -19063,7 +19063,7 @@
       "country": "IT",
       "name": "BAGHERIA",
       "use_xx_prefix": false,
-      "description": "",
+      "description": "-",
       "user_count": "000",
       "port": 42100,
       "ipv4": "81.56.72.184",
