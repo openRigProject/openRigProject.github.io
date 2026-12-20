@@ -1228,6 +1228,17 @@
       "ipv6": null
     },
     {
+      "designator": "00167",
+      "country": "US",
+      "name": "Ghost YSF Ref",
+      "use_xx_prefix": false,
+      "description": "",
+      "user_count": "000",
+      "port": 42002,
+      "ipv4": "108.80.237.74",
+      "ipv6": null
+    },
+    {
       "designator": "00169",
       "country": "DE",
       "name": "XLX169",
@@ -11168,7 +11179,7 @@
       "description": "CostaAtlantica",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "186.61.101.150",
+      "ipv4": "186.61.96.50",
       "ipv6": null
     },
     {
@@ -18538,7 +18549,7 @@
       "description": "IR8UCW YSF REF",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "95.252.151.119",
+      "ipv4": "213.45.220.159",
       "ipv6": null
     },
     {
