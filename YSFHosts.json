@@ -2138,7 +2138,7 @@
       "user_count": "000",
       "port": 42000,
       "ipv4": "73.127.218.140",
-      "ipv6": "2601:8c0:100:ac0::7b29"
+      "ipv6": "2601:8c0:100:ac0::83b9"
     },
     {
       "designator": "00506",
@@ -2830,8 +2830,8 @@
       "description": "FLEXIBLE RADIO",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "45.77.68.55",
-      "ipv6": "2001:19f0:6000:4f78:5400:7ff:fe22:5df1"
+      "ipv4": "45.77.122.3",
+      "ipv6": "2001:19f0:6000:48b9:5400:7ff:fe32:8b16"
     },
     {
       "designator": "00836",
@@ -3998,17 +3998,6 @@
       "port": 42000,
       "ipv4": "203.137.123.89",
       "ipv6": null
-    },
-    {
-      "designator": "03617",
-      "country": "GB",
-      "name": "M0DWK-YSF",
-      "use_xx_prefix": false,
-      "description": "Test reflector",
-      "user_count": "000",
-      "port": 42000,
-      "ipv4": "217.155.206.7",
-      "ipv6": "2a02:8012:89b3:10:216:3eff:fef3:1bff"
     },
     {
       "designator": "03711",
@@ -13951,7 +13940,7 @@
       "description": "ForthValley2",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "82.34.252.28",
+      "ipv4": "80.192.57.153",
       "ipv6": null
     },
     {
