@@ -2127,7 +2127,7 @@
       "user_count": "000",
       "port": 42000,
       "ipv4": "73.127.218.140",
-      "ipv6": "2601:8c0:100:ac0::7b29"
+      "ipv6": "2601:8c0:100:ac0::83b9"
     },
     {
       "designator": "00506",
@@ -4206,6 +4206,17 @@
       "user_count": "000",
       "port": 42000,
       "ipv4": "70.44.20.24",
+      "ipv6": null
+    },
+    {
+      "designator": "06487",
+      "country": "US",
+      "name": "RagChewYSFHub",
+      "use_xx_prefix": false,
+      "description": "TGIF: 6487",
+      "user_count": "000",
+      "port": 42000,
+      "ipv4": "76.49.176.102",
       "ipv6": null
     },
     {
@@ -7221,17 +7232,6 @@
       "port": 42000,
       "ipv4": "57.131.25.19",
       "ipv6": null
-    },
-    {
-      "designator": "21909",
-      "country": "US",
-      "name": "PRIDE-2",
-      "use_xx_prefix": true,
-      "description": "LGBTQIA+ HAMS",
-      "user_count": "000",
-      "port": 42006,
-      "ipv4": "5.78.179.25",
-      "ipv6": "2a01:4ff:1f0:abd4::1"
     },
     {
       "designator": "21957",
@@ -13929,7 +13929,7 @@
       "description": "YSF PIRS",
       "user_count": "000",
       "port": 42395,
-      "ipv4": "31.189.240.46",
+      "ipv4": "151.63.243.91",
       "ipv6": null
     },
     {
