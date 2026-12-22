@@ -2127,7 +2127,7 @@
       "user_count": "000",
       "port": 42000,
       "ipv4": "73.127.218.140",
-      "ipv6": "2601:8c0:100:ac0::83b9"
+      "ipv6": "2601:8c0:100:ac0::7b29"
     },
     {
       "designator": "00506",
@@ -5668,7 +5668,7 @@
       "description": "CHAT",
       "user_count": "000",
       "port": 42009,
-      "ipv4": "88.207.75.145",
+      "ipv4": "88.207.75.211",
       "ipv6": null
     },
     {
@@ -7223,6 +7223,17 @@
       "ipv6": null
     },
     {
+      "designator": "21909",
+      "country": "US",
+      "name": "PRIDE-2",
+      "use_xx_prefix": true,
+      "description": "LGBTQIA+ HAMS",
+      "user_count": "000",
+      "port": 42006,
+      "ipv4": "5.78.179.25",
+      "ipv6": "2a01:4ff:1f0:abd4::1"
+    },
+    {
       "designator": "21957",
       "country": "IT",
       "name": "XLX 957",
@@ -7368,9 +7379,9 @@
     {
       "designator": "22209",
       "country": "IT",
-      "name": "IT-Radio Grou",
+      "name": "IT-RadioGroup",
       "use_xx_prefix": false,
-      "description": "Radio Group",
+      "description": "IT Radio",
       "user_count": "000",
       "port": 42000,
       "ipv4": "80.211.144.146",
@@ -16217,6 +16228,17 @@
       "description": "AARN to DVNZ",
       "user_count": "000",
       "port": 42004,
+      "ipv4": "44.27.143.69",
+      "ipv6": null
+    },
+    {
+      "designator": "66489",
+      "country": "US",
+      "name": "AARN-ECHO",
+      "use_xx_prefix": true,
+      "description": "AARN Echo Test",
+      "user_count": "000",
+      "port": 42006,
       "ipv4": "44.27.143.69",
       "ipv6": null
     },
