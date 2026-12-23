@@ -2127,7 +2127,7 @@
       "user_count": "000",
       "port": 42000,
       "ipv4": "73.127.218.140",
-      "ipv6": "2601:8c0:100:ac0::83b9"
+      "ipv6": "2601:8c0:100:ac0::7b29"
     },
     {
       "designator": "00506",
@@ -2314,6 +2314,17 @@
       "user_count": "000",
       "port": 42004,
       "ipv4": "107.221.29.130",
+      "ipv6": null
+    },
+    {
+      "designator": "00555",
+      "country": "GB",
+      "name": "Sussex Chat",
+      "use_xx_prefix": false,
+      "description": "YSF SX Chat",
+      "user_count": "000",
+      "port": 42002,
+      "ipv4": "46.64.64.92",
       "ipv6": null
     },
     {
@@ -3292,7 +3303,7 @@
       "description": "Turk Konferans",
       "user_count": "000",
       "port": 42453,
-      "ipv4": "151.250.94.150",
+      "ipv4": "141.148.224.184",
       "ipv6": null
     },
     {
@@ -3523,7 +3534,7 @@
       "description": "Turkiye 1923",
       "user_count": "000",
       "port": 42923,
-      "ipv4": "151.250.94.150",
+      "ipv4": "141.148.224.184",
       "ipv6": null
     },
     {
@@ -3798,7 +3809,7 @@
       "description": "YSF Samsun",
       "user_count": "000",
       "port": 42055,
-      "ipv4": "151.250.94.150",
+      "ipv4": "141.148.224.184",
       "ipv6": null
     },
     {
@@ -3809,7 +3820,7 @@
       "description": "YSF Tekirdag",
       "user_count": "000",
       "port": 42059,
-      "ipv4": "151.250.94.150",
+      "ipv4": "141.148.224.184",
       "ipv6": null
     },
     {
@@ -6086,7 +6097,7 @@
       "description": "YSF Malaysia",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "104.21.68.188",
+      "ipv4": "172.67.197.213",
       "ipv6": "2606:4700:3034::ac43:c5d5"
     },
     {
@@ -9665,17 +9676,6 @@
       "ipv6": null
     },
     {
-      "designator": "28601",
-      "country": "TR",
-      "name": "YSF Adana",
-      "use_xx_prefix": true,
-      "description": "YSF Adana",
-      "user_count": "000",
-      "port": 42001,
-      "ipv4": "151.250.94.150",
-      "ipv6": null
-    },
-    {
       "designator": "28602",
       "country": "TR",
       "name": "YSF Adiyaman",
@@ -9683,7 +9683,7 @@
       "description": "YSF Adiyaman",
       "user_count": "000",
       "port": 42002,
-      "ipv4": "151.250.94.150",
+      "ipv4": "141.148.224.184",
       "ipv6": null
     },
     {
@@ -9694,7 +9694,7 @@
       "description": "YSF Afyon",
       "user_count": "000",
       "port": 42003,
-      "ipv4": "151.250.94.150",
+      "ipv4": "141.148.224.184",
       "ipv6": null
     },
     {
@@ -9705,7 +9705,7 @@
       "description": "YSF Agri",
       "user_count": "000",
       "port": 42004,
-      "ipv4": "151.250.94.150",
+      "ipv4": "141.148.224.184",
       "ipv6": null
     },
     {
@@ -9716,7 +9716,7 @@
       "description": "YSF Amasya",
       "user_count": "000",
       "port": 42005,
-      "ipv4": "151.250.94.150",
+      "ipv4": "141.148.224.184",
       "ipv6": null
     },
     {
@@ -9727,7 +9727,7 @@
       "description": "YSF Ankara",
       "user_count": "000",
       "port": 42006,
-      "ipv4": "151.250.94.150",
+      "ipv4": "141.148.224.184",
       "ipv6": null
     },
     {
@@ -9738,7 +9738,7 @@
       "description": "YSF Antalya",
       "user_count": "000",
       "port": 42007,
-      "ipv4": "151.250.94.150",
+      "ipv4": "141.148.224.184",
       "ipv6": null
     },
     {
@@ -9749,7 +9749,7 @@
       "description": "YSF Artvin",
       "user_count": "000",
       "port": 42008,
-      "ipv4": "151.250.94.150",
+      "ipv4": "141.148.224.184",
       "ipv6": null
     },
     {
@@ -9760,7 +9760,7 @@
       "description": "YSF Aydin",
       "user_count": "000",
       "port": 42009,
-      "ipv4": "151.250.94.150",
+      "ipv4": "141.148.224.184",
       "ipv6": null
     },
     {
@@ -9771,7 +9771,7 @@
       "description": "YSF Balikesir",
       "user_count": "000",
       "port": 42010,
-      "ipv4": "151.250.94.150",
+      "ipv4": "141.148.224.184",
       "ipv6": null
     },
     {
@@ -9782,7 +9782,7 @@
       "description": "YSF Bilecik",
       "user_count": "000",
       "port": 42011,
-      "ipv4": "151.250.94.150",
+      "ipv4": "141.148.224.184",
       "ipv6": null
     },
     {
@@ -9793,7 +9793,7 @@
       "description": "YSF Bingol",
       "user_count": "000",
       "port": 42012,
-      "ipv4": "151.250.94.150",
+      "ipv4": "141.148.224.184",
       "ipv6": null
     },
     {
@@ -9804,7 +9804,7 @@
       "description": "YSF Bitlis",
       "user_count": "000",
       "port": 42013,
-      "ipv4": "151.250.94.150",
+      "ipv4": "141.148.224.184",
       "ipv6": null
     },
     {
@@ -9815,7 +9815,7 @@
       "description": "YSF Bolu",
       "user_count": "000",
       "port": 42014,
-      "ipv4": "151.250.94.150",
+      "ipv4": "141.148.224.184",
       "ipv6": null
     },
     {
@@ -9826,7 +9826,7 @@
       "description": "YSF Burdur",
       "user_count": "000",
       "port": 42015,
-      "ipv4": "151.250.94.150",
+      "ipv4": "141.148.224.184",
       "ipv6": null
     },
     {
@@ -9837,7 +9837,7 @@
       "description": "YSF Bursa",
       "user_count": "000",
       "port": 42016,
-      "ipv4": "151.250.94.150",
+      "ipv4": "141.148.224.184",
       "ipv6": null
     },
     {
@@ -9848,7 +9848,7 @@
       "description": "YSF Canakkale",
       "user_count": "000",
       "port": 42017,
-      "ipv4": "151.250.94.150",
+      "ipv4": "141.148.224.184",
       "ipv6": null
     },
     {
@@ -9859,7 +9859,7 @@
       "description": "YSF Cankiri",
       "user_count": "000",
       "port": 42018,
-      "ipv4": "151.250.94.150",
+      "ipv4": "141.148.224.184",
       "ipv6": null
     },
     {
@@ -9870,7 +9870,7 @@
       "description": "YSF Corum",
       "user_count": "000",
       "port": 42019,
-      "ipv4": "151.250.94.150",
+      "ipv4": "141.148.224.184",
       "ipv6": null
     },
     {
@@ -9881,7 +9881,7 @@
       "description": "YSF Denizli",
       "user_count": "000",
       "port": 42020,
-      "ipv4": "151.250.94.150",
+      "ipv4": "141.148.224.184",
       "ipv6": null
     },
     {
@@ -9892,7 +9892,7 @@
       "description": "Diyarbakir",
       "user_count": "000",
       "port": 42021,
-      "ipv4": "151.250.94.150",
+      "ipv4": "141.148.224.184",
       "ipv6": null
     },
     {
@@ -9903,7 +9903,7 @@
       "description": "YSF Edirne",
       "user_count": "000",
       "port": 42022,
-      "ipv4": "151.250.94.150",
+      "ipv4": "141.148.224.184",
       "ipv6": null
     },
     {
@@ -9914,7 +9914,7 @@
       "description": "YSF Elazig",
       "user_count": "000",
       "port": 42023,
-      "ipv4": "151.250.94.150",
+      "ipv4": "141.148.224.184",
       "ipv6": null
     },
     {
@@ -9925,7 +9925,7 @@
       "description": "YSF Erzincan",
       "user_count": "000",
       "port": 42024,
-      "ipv4": "151.250.94.150",
+      "ipv4": "141.148.224.184",
       "ipv6": null
     },
     {
@@ -9936,7 +9936,7 @@
       "description": "YSF Erzurum",
       "user_count": "000",
       "port": 42025,
-      "ipv4": "151.250.94.150",
+      "ipv4": "141.148.224.184",
       "ipv6": null
     },
     {
@@ -9947,7 +9947,7 @@
       "description": "YSF Eskisehir",
       "user_count": "000",
       "port": 42026,
-      "ipv4": "151.250.94.150",
+      "ipv4": "141.148.224.184",
       "ipv6": null
     },
     {
@@ -9958,7 +9958,7 @@
       "description": "YSF Gaziantep",
       "user_count": "000",
       "port": 42027,
-      "ipv4": "151.250.94.150",
+      "ipv4": "141.148.224.184",
       "ipv6": null
     },
     {
@@ -9969,7 +9969,7 @@
       "description": "YSF Giresun",
       "user_count": "000",
       "port": 42028,
-      "ipv4": "151.250.94.150",
+      "ipv4": "141.148.224.184",
       "ipv6": null
     },
     {
@@ -9980,7 +9980,7 @@
       "description": "YSF Gumushane",
       "user_count": "000",
       "port": 42029,
-      "ipv4": "151.250.94.150",
+      "ipv4": "141.148.224.184",
       "ipv6": null
     },
     {
@@ -9991,7 +9991,7 @@
       "description": "YSF Hakkari",
       "user_count": "000",
       "port": 42030,
-      "ipv4": "151.250.94.150",
+      "ipv4": "141.148.224.184",
       "ipv6": null
     },
     {
@@ -10002,7 +10002,7 @@
       "description": "YSF Hatay",
       "user_count": "000",
       "port": 42031,
-      "ipv4": "151.250.94.150",
+      "ipv4": "141.148.224.184",
       "ipv6": null
     },
     {
@@ -10013,7 +10013,7 @@
       "description": "YSF Isparta",
       "user_count": "000",
       "port": 42032,
-      "ipv4": "151.250.94.150",
+      "ipv4": "141.148.224.184",
       "ipv6": null
     },
     {
@@ -10024,7 +10024,7 @@
       "description": "YSF Mersin",
       "user_count": "000",
       "port": 42033,
-      "ipv4": "151.250.94.150",
+      "ipv4": "141.148.224.184",
       "ipv6": null
     },
     {
@@ -10035,7 +10035,7 @@
       "description": "YSF Istanbul",
       "user_count": "000",
       "port": 42034,
-      "ipv4": "151.250.94.150",
+      "ipv4": "141.148.224.184",
       "ipv6": null
     },
     {
@@ -10046,7 +10046,7 @@
       "description": "YSF Izmir",
       "user_count": "000",
       "port": 42035,
-      "ipv4": "151.250.94.150",
+      "ipv4": "141.148.224.184",
       "ipv6": null
     },
     {
@@ -10057,7 +10057,7 @@
       "description": "YSF Kars",
       "user_count": "000",
       "port": 42036,
-      "ipv4": "151.250.94.150",
+      "ipv4": "141.148.224.184",
       "ipv6": null
     },
     {
@@ -10068,7 +10068,7 @@
       "description": "YSF Kastamonu",
       "user_count": "000",
       "port": 42037,
-      "ipv4": "151.250.94.150",
+      "ipv4": "141.148.224.184",
       "ipv6": null
     },
     {
@@ -10079,7 +10079,7 @@
       "description": "YSF Kayseri",
       "user_count": "000",
       "port": 42038,
-      "ipv4": "151.250.94.150",
+      "ipv4": "141.148.224.184",
       "ipv6": null
     },
     {
@@ -10090,7 +10090,7 @@
       "description": "Kirklareli",
       "user_count": "000",
       "port": 42039,
-      "ipv4": "151.250.94.150",
+      "ipv4": "141.148.224.184",
       "ipv6": null
     },
     {
@@ -10101,7 +10101,7 @@
       "description": "YSF Kirsehir",
       "user_count": "000",
       "port": 42040,
-      "ipv4": "151.250.94.150",
+      "ipv4": "141.148.224.184",
       "ipv6": null
     },
     {
@@ -10112,7 +10112,7 @@
       "description": "YSF Kocaeli",
       "user_count": "000",
       "port": 42041,
-      "ipv4": "151.250.94.150",
+      "ipv4": "141.148.224.184",
       "ipv6": null
     },
     {
@@ -10123,7 +10123,7 @@
       "description": "YSF Konya",
       "user_count": "000",
       "port": 42042,
-      "ipv4": "151.250.94.150",
+      "ipv4": "141.148.224.184",
       "ipv6": null
     },
     {
@@ -10134,7 +10134,7 @@
       "description": "YSF Kutahya",
       "user_count": "000",
       "port": 42043,
-      "ipv4": "151.250.94.150",
+      "ipv4": "141.148.224.184",
       "ipv6": null
     },
     {
@@ -10145,7 +10145,7 @@
       "description": "YSF Malatya",
       "user_count": "000",
       "port": 42044,
-      "ipv4": "151.250.94.150",
+      "ipv4": "141.148.224.184",
       "ipv6": null
     },
     {
@@ -10156,7 +10156,7 @@
       "description": "YSF Manisa",
       "user_count": "000",
       "port": 42045,
-      "ipv4": "151.250.94.150",
+      "ipv4": "141.148.224.184",
       "ipv6": null
     },
     {
@@ -10167,7 +10167,7 @@
       "description": "YSF K Maras",
       "user_count": "000",
       "port": 42046,
-      "ipv4": "151.250.94.150",
+      "ipv4": "141.148.224.184",
       "ipv6": null
     },
     {
@@ -10178,7 +10178,7 @@
       "description": "YSF Mardin",
       "user_count": "000",
       "port": 42047,
-      "ipv4": "151.250.94.150",
+      "ipv4": "141.148.224.184",
       "ipv6": null
     },
     {
@@ -10189,7 +10189,7 @@
       "description": "YSF Mugla",
       "user_count": "000",
       "port": 42048,
-      "ipv4": "151.250.94.150",
+      "ipv4": "141.148.224.184",
       "ipv6": null
     },
     {
@@ -10200,7 +10200,7 @@
       "description": "YSF Mus",
       "user_count": "000",
       "port": 42049,
-      "ipv4": "151.250.94.150",
+      "ipv4": "141.148.224.184",
       "ipv6": null
     },
     {
@@ -10211,7 +10211,7 @@
       "description": "YSF Nevsehir",
       "user_count": "000",
       "port": 42050,
-      "ipv4": "151.250.94.150",
+      "ipv4": "141.148.224.184",
       "ipv6": null
     },
     {
@@ -10222,7 +10222,7 @@
       "description": "YSF Nigde",
       "user_count": "000",
       "port": 42051,
-      "ipv4": "151.250.94.150",
+      "ipv4": "141.148.224.184",
       "ipv6": null
     },
     {
@@ -10233,7 +10233,7 @@
       "description": "YSF Ordu",
       "user_count": "000",
       "port": 42052,
-      "ipv4": "151.250.94.150",
+      "ipv4": "141.148.224.184",
       "ipv6": null
     },
     {
@@ -10244,7 +10244,7 @@
       "description": "YSF Rize",
       "user_count": "000",
       "port": 42053,
-      "ipv4": "151.250.94.150",
+      "ipv4": "141.148.224.184",
       "ipv6": null
     },
     {
@@ -10255,7 +10255,7 @@
       "description": "YSF Sakarya",
       "user_count": "000",
       "port": 42054,
-      "ipv4": "151.250.94.150",
+      "ipv4": "141.148.224.184",
       "ipv6": null
     },
     {
@@ -10277,7 +10277,7 @@
       "description": "YSF Siirt",
       "user_count": "000",
       "port": 42056,
-      "ipv4": "151.250.94.150",
+      "ipv4": "141.148.224.184",
       "ipv6": null
     },
     {
@@ -10288,7 +10288,7 @@
       "description": "YSF Sinop",
       "user_count": "000",
       "port": 42057,
-      "ipv4": "151.250.94.150",
+      "ipv4": "141.148.224.184",
       "ipv6": null
     },
     {
@@ -10299,7 +10299,7 @@
       "description": "YSF Sivas",
       "user_count": "000",
       "port": 42058,
-      "ipv4": "151.250.94.150",
+      "ipv4": "141.148.224.184",
       "ipv6": null
     },
     {
@@ -10321,7 +10321,7 @@
       "description": "YSF Tokat",
       "user_count": "000",
       "port": 42060,
-      "ipv4": "151.250.94.150",
+      "ipv4": "141.148.224.184",
       "ipv6": null
     },
     {
@@ -10332,7 +10332,7 @@
       "description": "YSF Trabzon",
       "user_count": "000",
       "port": 42061,
-      "ipv4": "151.250.94.150",
+      "ipv4": "141.148.224.184",
       "ipv6": null
     },
     {
@@ -10343,7 +10343,7 @@
       "description": "YSF Tunceli",
       "user_count": "000",
       "port": 42062,
-      "ipv4": "151.250.94.150",
+      "ipv4": "141.148.224.184",
       "ipv6": null
     },
     {
@@ -10354,7 +10354,7 @@
       "description": "YSF Sanliurfa",
       "user_count": "000",
       "port": 42063,
-      "ipv4": "151.250.94.150",
+      "ipv4": "141.148.224.184",
       "ipv6": null
     },
     {
@@ -10365,7 +10365,7 @@
       "description": "YSF Usak",
       "user_count": "000",
       "port": 42064,
-      "ipv4": "151.250.94.150",
+      "ipv4": "141.148.224.184",
       "ipv6": null
     },
     {
@@ -10376,7 +10376,7 @@
       "description": "YSF Van",
       "user_count": "000",
       "port": 42065,
-      "ipv4": "151.250.94.150",
+      "ipv4": "141.148.224.184",
       "ipv6": null
     },
     {
@@ -10387,7 +10387,7 @@
       "description": "YSF Yozgat",
       "user_count": "000",
       "port": 42066,
-      "ipv4": "151.250.94.150",
+      "ipv4": "141.148.224.184",
       "ipv6": null
     },
     {
@@ -10398,7 +10398,7 @@
       "description": "YSF Zonguldak",
       "user_count": "000",
       "port": 42067,
-      "ipv4": "151.250.94.150",
+      "ipv4": "141.148.224.184",
       "ipv6": null
     },
     {
@@ -10409,7 +10409,7 @@
       "description": "YSF Aksaray",
       "user_count": "000",
       "port": 42068,
-      "ipv4": "151.250.94.150",
+      "ipv4": "141.148.224.184",
       "ipv6": null
     },
     {
@@ -10420,7 +10420,7 @@
       "description": "YSF Bayburt",
       "user_count": "000",
       "port": 42069,
-      "ipv4": "151.250.94.150",
+      "ipv4": "141.148.224.184",
       "ipv6": null
     },
     {
@@ -10431,7 +10431,7 @@
       "description": "YSF Karaman",
       "user_count": "000",
       "port": 42070,
-      "ipv4": "151.250.94.150",
+      "ipv4": "141.148.224.184",
       "ipv6": null
     },
     {
@@ -10442,7 +10442,7 @@
       "description": "YSF Kirikkale",
       "user_count": "000",
       "port": 42071,
-      "ipv4": "151.250.94.150",
+      "ipv4": "141.148.224.184",
       "ipv6": null
     },
     {
@@ -10453,7 +10453,7 @@
       "description": "YSF Batman",
       "user_count": "000",
       "port": 42072,
-      "ipv4": "151.250.94.150",
+      "ipv4": "141.148.224.184",
       "ipv6": null
     },
     {
@@ -10464,7 +10464,7 @@
       "description": "YSF Sirnak",
       "user_count": "000",
       "port": 42073,
-      "ipv4": "151.250.94.150",
+      "ipv4": "141.148.224.184",
       "ipv6": null
     },
     {
@@ -10475,7 +10475,7 @@
       "description": "YSF Bartin",
       "user_count": "000",
       "port": 42074,
-      "ipv4": "151.250.94.150",
+      "ipv4": "141.148.224.184",
       "ipv6": null
     },
     {
@@ -10486,7 +10486,7 @@
       "description": "YSF Ardahan",
       "user_count": "000",
       "port": 42075,
-      "ipv4": "151.250.94.150",
+      "ipv4": "141.148.224.184",
       "ipv6": null
     },
     {
@@ -10497,7 +10497,7 @@
       "description": "YSF Igdir",
       "user_count": "000",
       "port": 42076,
-      "ipv4": "151.250.94.150",
+      "ipv4": "141.148.224.184",
       "ipv6": null
     },
     {
@@ -10519,7 +10519,7 @@
       "description": "YSF Karabuk",
       "user_count": "000",
       "port": 42078,
-      "ipv4": "151.250.94.150",
+      "ipv4": "141.148.224.184",
       "ipv6": null
     },
     {
@@ -10530,7 +10530,7 @@
       "description": "YSF Kilis",
       "user_count": "000",
       "port": 42079,
-      "ipv4": "151.250.94.150",
+      "ipv4": "141.148.224.184",
       "ipv6": null
     },
     {
@@ -10541,7 +10541,7 @@
       "description": "YSF Osmaniye",
       "user_count": "000",
       "port": 42080,
-      "ipv4": "151.250.94.150",
+      "ipv4": "141.148.224.184",
       "ipv6": null
     },
     {
@@ -10552,7 +10552,7 @@
       "description": "YSF Duzce",
       "user_count": "000",
       "port": 42081,
-      "ipv4": "151.250.94.150",
+      "ipv4": "141.148.224.184",
       "ipv6": null
     },
     {
@@ -10585,7 +10585,7 @@
       "description": "YSF Bremen",
       "user_count": "000",
       "port": 42003,
-      "ipv4": "90.186.115.140",
+      "ipv4": "90.186.91.85",
       "ipv6": null
     },
     {
@@ -15363,6 +15363,17 @@
       "ipv6": null
     },
     {
+      "designator": "59087",
+      "country": "CA",
+      "name": "5 MultiMode",
+      "use_xx_prefix": false,
+      "description": "5 MM Network",
+      "user_count": "000",
+      "port": 42000,
+      "ipv4": "216.128.178.234",
+      "ipv6": null
+    },
+    {
       "designator": "59115",
       "country": "NZ",
       "name": "Canterbury-NZ",
@@ -17295,7 +17306,7 @@
       "description": "Kloenschnack",
       "user_count": "000",
       "port": 42002,
-      "ipv4": "91.56.74.198",
+      "ipv4": "91.63.168.144",
       "ipv6": null
     },
     {
