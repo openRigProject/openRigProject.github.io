@@ -2317,17 +2317,6 @@
       "ipv6": null
     },
     {
-      "designator": "00555",
-      "country": "GB",
-      "name": "Sussex Chat",
-      "use_xx_prefix": false,
-      "description": "YSF SX Chat",
-      "user_count": "000",
-      "port": 42002,
-      "ipv4": "46.64.64.92",
-      "ipv6": null
-    },
-    {
       "designator": "00564",
       "country": "GB",
       "name": "URF429",
@@ -6097,8 +6086,8 @@
       "description": "YSF Malaysia",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "103.197.58.223",
-      "ipv6": null
+      "ipv4": "104.21.68.188",
+      "ipv6": "2606:4700:3034::ac43:c5d5"
     },
     {
       "designator": "18829",
@@ -6372,7 +6361,7 @@
       "description": "HELLAS-ADNDMR",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "77.179.136.59",
+      "ipv4": "93.130.199.91",
       "ipv6": null
     },
     {
@@ -8088,7 +8077,7 @@
       "description": "Bridge XE1RAG",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "187.170.55.143",
+      "ipv4": "189.146.54.95",
       "ipv6": null
     },
     {
@@ -9013,7 +9002,7 @@
       "user_count": "000",
       "port": 42000,
       "ipv4": null,
-      "ipv6": "2001:9e8:341b:c600:8aa2:9eff:fe8b:e708"
+      "ipv6": "2001:9e8:3428:b00:8aa2:9eff:fe8b:e708"
     },
     {
       "designator": "26299",
@@ -9265,7 +9254,7 @@
       "description": "",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "79.184.115.143",
+      "ipv4": "79.184.118.44",
       "ipv6": null
     },
     {
@@ -9661,7 +9650,7 @@
       "description": "Wakefield UK",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "109.158.153.250",
+      "ipv4": "86.142.136.134",
       "ipv6": null
     },
     {
@@ -12675,8 +12664,8 @@
       "description": "SINGAPORE-YSF",
       "user_count": "000",
       "port": 42002,
-      "ipv4": "103.197.58.223",
-      "ipv6": null
+      "ipv4": "104.21.68.188",
+      "ipv6": "2606:4700:3034::ac43:c5d5"
     },
     {
       "designator": "42001",
@@ -13280,7 +13269,7 @@
       "description": "Lokale Gruppe",
       "user_count": "000",
       "port": 42003,
-      "ipv4": "77.12.112.180",
+      "ipv4": "77.181.255.112",
       "ipv6": null
     },
     {
@@ -15007,7 +14996,7 @@
       "description": "XLX647-YSF",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "110.169.143.127",
+      "ipv4": "110.169.142.219",
       "ipv6": null
     },
     {
@@ -16085,8 +16074,8 @@
       "description": "Only VW-mode",
       "user_count": "000",
       "port": 42002,
-      "ipv4": "91.16.227.39",
-      "ipv6": "2003:c9:8fff:2c03:e228:6dff:fe74:b559"
+      "ipv4": "193.159.40.200",
+      "ipv6": "2003:c9:8fff:3292:e228:6dff:fe74:b559"
     },
     {
       "designator": "65083",
@@ -16096,8 +16085,8 @@
       "description": "Test",
       "user_count": "000",
       "port": 42003,
-      "ipv4": "91.16.227.39",
-      "ipv6": "2003:c9:8fff:2c03:e228:6dff:fe74:b559"
+      "ipv4": "193.159.40.200",
+      "ipv6": "2003:c9:8fff:3292:e228:6dff:fe74:b559"
     },
     {
       "designator": "65084",
@@ -16107,8 +16096,8 @@
       "description": "Bayern",
       "user_count": "000",
       "port": 42004,
-      "ipv4": "91.16.227.39",
-      "ipv6": "2003:c9:8fff:2c03:e228:6dff:fe74:b559"
+      "ipv4": "193.159.40.200",
+      "ipv6": "2003:c9:8fff:3292:e228:6dff:fe74:b559"
     },
     {
       "designator": "65085",
@@ -16118,8 +16107,8 @@
       "description": "Munich",
       "user_count": "000",
       "port": 42005,
-      "ipv4": "91.16.227.39",
-      "ipv6": "2003:c9:8fff:2c03:e228:6dff:fe74:b559"
+      "ipv4": "193.159.40.200",
+      "ipv6": "2003:c9:8fff:3292:e228:6dff:fe74:b559"
     },
     {
       "designator": "65102",
@@ -16437,7 +16426,7 @@
       "description": "JAPAN KANAZAWA",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "153.216.117.160",
+      "ipv4": "153.130.179.107",
       "ipv6": null
     },
     {
@@ -17306,7 +17295,7 @@
       "description": "Kloenschnack",
       "user_count": "000",
       "port": 42002,
-      "ipv4": "91.56.90.112",
+      "ipv4": "91.56.74.198",
       "ipv6": null
     },
     {
@@ -19396,7 +19385,7 @@
       "description": "C4FM JAPAN",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "153.227.57.57",
+      "ipv4": "153.221.150.85",
       "ipv6": null
     },
     {
