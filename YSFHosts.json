@@ -1514,6 +1514,17 @@
       "ipv6": null
     },
     {
+      "designator": "00247",
+      "country": "GB",
+      "name": "XLX247",
+      "use_xx_prefix": false,
+      "description": "XLX247",
+      "user_count": "000",
+      "port": 42000,
+      "ipv4": "172.236.8.198",
+      "ipv6": null
+    },
+    {
       "designator": "00252",
       "country": "GB",
       "name": "XLX042 - WDRG",
@@ -2348,6 +2359,17 @@
       "port": 42000,
       "ipv4": "195.35.19.189",
       "ipv6": "2a02:4780:14:23a7::1"
+    },
+    {
+      "designator": "00600",
+      "country": "GR",
+      "name": "XLX600",
+      "use_xx_prefix": false,
+      "description": "XLX600",
+      "user_count": "000",
+      "port": 42000,
+      "ipv4": "44.31.91.240",
+      "ipv6": null
     },
     {
       "designator": "00607",
@@ -4183,7 +4205,7 @@
       "description": "Public test",
       "user_count": "000",
       "port": 42050,
-      "ipv4": "190.50.122.177",
+      "ipv4": "181.21.27.57",
       "ipv6": null
     },
     {
@@ -6098,7 +6120,7 @@
       "user_count": "000",
       "port": 42000,
       "ipv4": "172.67.197.213",
-      "ipv6": "2606:4700:3034::ac43:c5d5"
+      "ipv6": "2606:4700:3036::6815:44bc"
     },
     {
       "designator": "18829",
@@ -12664,8 +12686,8 @@
       "description": "SINGAPORE-YSF",
       "user_count": "000",
       "port": 42002,
-      "ipv4": "104.21.68.188",
-      "ipv6": "2606:4700:3034::ac43:c5d5"
+      "ipv4": "172.67.197.213",
+      "ipv6": "2606:4700:3036::6815:44bc"
     },
     {
       "designator": "42001",
@@ -16878,7 +16900,7 @@
       "user_count": "000",
       "port": 42001,
       "ipv4": "179.247.132.53",
-      "ipv6": "2804:7f0:b771:12ce:8ce7:9d18:77c1:bbe8"
+      "ipv6": "2804:7f0:b771:12ce:8195:f829:71f7:9ed2"
     },
     {
       "designator": "72407",
@@ -16889,7 +16911,7 @@
       "user_count": "000",
       "port": 42100,
       "ipv4": "179.247.132.53",
-      "ipv6": "2804:7f0:b771:12ce:8ce7:9d18:77c1:bbe8"
+      "ipv6": "2804:7f0:b771:12ce:8195:f829:71f7:9ed2"
     },
     {
       "designator": "72420",
