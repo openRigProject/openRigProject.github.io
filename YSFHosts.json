@@ -2819,8 +2819,8 @@
       "description": "FLEXIBLE RADIO",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "45.77.122.3",
-      "ipv6": "2001:19f0:6000:48b9:5400:7ff:fe32:8b16"
+      "ipv4": "45.76.70.28",
+      "ipv6": null
     },
     {
       "designator": "00836",
@@ -3391,7 +3391,7 @@
       "description": "Home reflector",
       "user_count": "000",
       "port": 42002,
-      "ipv4": "188.29.98.10",
+      "ipv4": "188.31.116.104",
       "ipv6": null
     },
     {
@@ -16878,7 +16878,7 @@
       "user_count": "000",
       "port": 42001,
       "ipv4": "179.247.132.53",
-      "ipv6": "2804:7f0:b771:12ce:b6a2:206d:1495:9c23"
+      "ipv6": "2804:7f0:b771:12ce:8ce7:9d18:77c1:bbe8"
     },
     {
       "designator": "72407",
@@ -16889,7 +16889,7 @@
       "user_count": "000",
       "port": 42100,
       "ipv4": "179.247.132.53",
-      "ipv6": "2804:7f0:b771:12ce:b6a2:206d:1495:9c23"
+      "ipv6": "2804:7f0:b771:12ce:8ce7:9d18:77c1:bbe8"
     },
     {
       "designator": "72420",
@@ -18197,7 +18197,7 @@
       "description": "N7MKY YSF",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "173.255.206.161",
+      "ipv4": "160.2.131.44",
       "ipv6": null
     },
     {
@@ -19474,6 +19474,17 @@
       "user_count": "000",
       "port": 42024,
       "ipv4": "45.89.91.78",
+      "ipv6": null
+    },
+    {
+      "designator": "99462",
+      "country": "US",
+      "name": "Sub-RMs",
+      "use_xx_prefix": false,
+      "description": "Sub Radiomen",
+      "user_count": "000",
+      "port": 42002,
+      "ipv4": "47.216.42.23",
       "ipv6": null
     },
     {
