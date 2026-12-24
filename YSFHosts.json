@@ -14644,7 +14644,7 @@
       "description": "GB-H1L8RE",
       "user_count": "000",
       "port": 42002,
-      "ipv4": "95.147.101.37",
+      "ipv4": "95.147.128.101",
       "ipv6": null
     },
     {
@@ -18340,7 +18340,7 @@
       "description": "SMC-ARES",
       "user_count": "000",
       "port": 42001,
-      "ipv4": "72.83.241.105",
+      "ipv4": "72.66.84.194",
       "ipv6": null
     },
     {
