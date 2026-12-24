@@ -1998,6 +1998,17 @@
       "ipv6": null
     },
     {
+      "designator": "00450",
+      "country": "US",
+      "name": "URF666",
+      "use_xx_prefix": false,
+      "description": "URF666",
+      "user_count": "000",
+      "port": 42000,
+      "ipv4": "192.129.133.84",
+      "ipv6": null
+    },
+    {
       "designator": "00451",
       "country": "DE",
       "name": "Olfen",
@@ -4216,7 +4227,7 @@
       "description": "chaseroom",
       "user_count": "000",
       "port": 42250,
-      "ipv4": "81.156.14.48",
+      "ipv4": "81.132.217.95",
       "ipv6": null
     },
     {
@@ -5232,6 +5243,17 @@
       "ipv6": null
     },
     {
+      "designator": "11110",
+      "country": "PL",
+      "name": "SR8UVC",
+      "use_xx_prefix": false,
+      "description": "CHOTYLOW - YSF",
+      "user_count": "000",
+      "port": 42012,
+      "ipv4": "185.237.161.170",
+      "ipv6": null
+    },
+    {
       "designator": "11111",
       "country": "PL",
       "name": "POLAND",
@@ -6120,7 +6142,7 @@
       "user_count": "000",
       "port": 42000,
       "ipv4": "172.67.197.213",
-      "ipv6": "2606:4700:3036::6815:44bc"
+      "ipv6": "2606:4700:3034::ac43:c5d5"
     },
     {
       "designator": "18829",
@@ -6394,7 +6416,7 @@
       "description": "HELLAS-ADNDMR",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "93.130.199.91",
+      "ipv4": "78.51.197.145",
       "ipv6": null
     },
     {
@@ -7527,7 +7549,7 @@
       "description": "URF288",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "95.235.136.178",
+      "ipv4": "95.234.140.163",
       "ipv6": null
     },
     {
@@ -9035,7 +9057,7 @@
       "user_count": "000",
       "port": 42000,
       "ipv4": null,
-      "ipv6": "2001:9e8:3428:b00:8aa2:9eff:fe8b:e708"
+      "ipv6": "2001:9e8:3433:8700:8aa2:9eff:fe8b:e708"
     },
     {
       "designator": "26299",
@@ -9287,7 +9309,7 @@
       "description": "",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "79.184.118.44",
+      "ipv4": "79.184.81.70",
       "ipv6": null
     },
     {
@@ -12686,8 +12708,8 @@
       "description": "SINGAPORE-YSF",
       "user_count": "000",
       "port": 42002,
-      "ipv4": "172.67.197.213",
-      "ipv6": "2606:4700:3036::6815:44bc"
+      "ipv4": "104.21.68.188",
+      "ipv6": "2606:4700:3034::ac43:c5d5"
     },
     {
       "designator": "42001",
@@ -13291,7 +13313,7 @@
       "description": "Lokale Gruppe",
       "user_count": "000",
       "port": 42003,
-      "ipv4": "77.181.255.112",
+      "ipv4": "78.51.143.179",
       "ipv6": null
     },
     {
@@ -15194,7 +15216,7 @@
       "description": "YSF-Reflektor",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "87.152.160.210",
+      "ipv4": "79.247.176.216",
       "ipv6": "2003:e9:f7ff:332c:3681:c4ff:fe19:a0b2"
     },
     {
@@ -15205,7 +15227,7 @@
       "description": "YSF-Reflektor",
       "user_count": "000",
       "port": 42032,
-      "ipv4": "87.152.160.210",
+      "ipv4": "79.247.176.216",
       "ipv6": "2003:e9:f7ff:332c:3681:c4ff:fe19:a0b2"
     },
     {
@@ -15216,7 +15238,7 @@
       "description": "YSF-Reflektor",
       "user_count": "000",
       "port": 42033,
-      "ipv4": "87.152.160.210",
+      "ipv4": "79.247.176.216",
       "ipv6": "2003:e9:f7ff:332c:3681:c4ff:fe19:a0b2"
     },
     {
@@ -16107,8 +16129,8 @@
       "description": "Only VW-mode",
       "user_count": "000",
       "port": 42002,
-      "ipv4": "193.159.40.200",
-      "ipv6": "2003:c9:8fff:3292:e228:6dff:fe74:b559"
+      "ipv4": "193.159.36.230",
+      "ipv6": "2003:c9:8fff:416a:e228:6dff:fe74:b559"
     },
     {
       "designator": "65083",
@@ -16118,8 +16140,8 @@
       "description": "Test",
       "user_count": "000",
       "port": 42003,
-      "ipv4": "193.159.40.200",
-      "ipv6": "2003:c9:8fff:3292:e228:6dff:fe74:b559"
+      "ipv4": "193.159.36.230",
+      "ipv6": "2003:c9:8fff:416a:e228:6dff:fe74:b559"
     },
     {
       "designator": "65084",
@@ -16129,8 +16151,8 @@
       "description": "Bayern",
       "user_count": "000",
       "port": 42004,
-      "ipv4": "193.159.40.200",
-      "ipv6": "2003:c9:8fff:3292:e228:6dff:fe74:b559"
+      "ipv4": "193.159.36.230",
+      "ipv6": "2003:c9:8fff:416a:e228:6dff:fe74:b559"
     },
     {
       "designator": "65085",
@@ -16140,8 +16162,8 @@
       "description": "Munich",
       "user_count": "000",
       "port": 42005,
-      "ipv4": "193.159.40.200",
-      "ipv6": "2003:c9:8fff:3292:e228:6dff:fe74:b559"
+      "ipv4": "193.159.36.230",
+      "ipv6": "2003:c9:8fff:416a:e228:6dff:fe74:b559"
     },
     {
       "designator": "65102",
@@ -18528,17 +18550,6 @@
       "user_count": "000",
       "port": 42000,
       "ipv4": "98.144.10.82",
-      "ipv6": null
-    },
-    {
-      "designator": "87318",
-      "country": "PL",
-      "name": "SR8UVC",
-      "use_xx_prefix": false,
-      "description": "YSF CHOTYLOW",
-      "user_count": "000",
-      "port": 42000,
-      "ipv4": "185.237.161.170",
       "ipv6": null
     },
     {
