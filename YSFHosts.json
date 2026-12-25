@@ -2138,7 +2138,7 @@
       "user_count": "000",
       "port": 42000,
       "ipv4": "73.127.218.140",
-      "ipv6": "2601:8c0:100:ac0::7b29"
+      "ipv6": "2601:8c0:100:ac0::83b9"
     },
     {
       "designator": "00506",
@@ -6416,7 +6416,7 @@
       "description": "HELLAS-ADNDMR",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "78.51.197.145",
+      "ipv4": "77.179.2.26",
       "ipv6": null
     },
     {
@@ -9057,7 +9057,7 @@
       "user_count": "000",
       "port": 42000,
       "ipv4": null,
-      "ipv6": "2001:9e8:3433:8700:8aa2:9eff:fe8b:e708"
+      "ipv6": "2001:9e8:343c:a900:8aa2:9eff:fe8b:e708"
     },
     {
       "designator": "26299",
@@ -9309,7 +9309,7 @@
       "description": "",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "79.184.81.70",
+      "ipv4": "79.184.94.14",
       "ipv6": null
     },
     {
@@ -13313,7 +13313,7 @@
       "description": "Lokale Gruppe",
       "user_count": "000",
       "port": 42003,
-      "ipv4": "78.51.143.179",
+      "ipv4": "77.184.216.253",
       "ipv6": null
     },
     {
@@ -16129,8 +16129,8 @@
       "description": "Only VW-mode",
       "user_count": "000",
       "port": 42002,
-      "ipv4": "193.159.36.230",
-      "ipv6": "2003:c9:8fff:416a:e228:6dff:fe74:b559"
+      "ipv4": "91.16.225.150",
+      "ipv6": "2003:c9:8fff:2a4c:e228:6dff:fe74:b559"
     },
     {
       "designator": "65083",
@@ -16140,8 +16140,8 @@
       "description": "Test",
       "user_count": "000",
       "port": 42003,
-      "ipv4": "193.159.36.230",
-      "ipv6": "2003:c9:8fff:416a:e228:6dff:fe74:b559"
+      "ipv4": "91.16.225.150",
+      "ipv6": "2003:c9:8fff:2a4c:e228:6dff:fe74:b559"
     },
     {
       "designator": "65084",
@@ -16151,8 +16151,8 @@
       "description": "Bayern",
       "user_count": "000",
       "port": 42004,
-      "ipv4": "193.159.36.230",
-      "ipv6": "2003:c9:8fff:416a:e228:6dff:fe74:b559"
+      "ipv4": "91.16.225.150",
+      "ipv6": "2003:c9:8fff:2a4c:e228:6dff:fe74:b559"
     },
     {
       "designator": "65085",
@@ -16162,8 +16162,8 @@
       "description": "Munich",
       "user_count": "000",
       "port": 42005,
-      "ipv4": "193.159.36.230",
-      "ipv6": "2003:c9:8fff:416a:e228:6dff:fe74:b559"
+      "ipv4": "91.16.225.150",
+      "ipv6": "2003:c9:8fff:2a4c:e228:6dff:fe74:b559"
     },
     {
       "designator": "65102",
