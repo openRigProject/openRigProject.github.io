@@ -2138,7 +2138,7 @@
       "user_count": "000",
       "port": 42000,
       "ipv4": "73.127.218.140",
-      "ipv6": "2601:8c0:100:ac0::83b9"
+      "ipv6": "2601:8c0:100:ac0::7b29"
     },
     {
       "designator": "00506",
@@ -8715,7 +8715,7 @@
       "description": "BM TG 250617",
       "user_count": "000",
       "port": 42000,
-      "ipv4": "37.18.35.2",
+      "ipv4": "89.221.227.9",
       "ipv6": null
     },
     {
@@ -9650,7 +9650,7 @@
       "description": "GREECE SV1HAB",
       "user_count": "000",
       "port": 42002,
-      "ipv4": "79.131.183.23",
+      "ipv4": "85.75.106.49",
       "ipv6": null
     },
     {
@@ -10641,6 +10641,17 @@
       "user_count": "000",
       "port": 42003,
       "ipv4": "90.186.91.85",
+      "ipv6": null
+    },
+    {
+      "designator": "28804",
+      "country": "GB",
+      "name": "GB7LA",
+      "use_xx_prefix": false,
+      "description": "GB7LA",
+      "user_count": "000",
+      "port": 42010,
+      "ipv4": "154.61.61.38",
       "ipv6": null
     },
     {
